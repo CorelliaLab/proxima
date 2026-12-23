@@ -1,0 +1,37 @@
+==========================================================================================
+P8A — INDEPENDENT 3D VERIFICATION, CONVERGENCE, CONTROLS & QUIET-START CAPTURE
+==========================================================================================
+
+[1] Full 3D Verification (Lab vs Carriage Frame, 10 s Sub-Period Extrema Sampling):
+  P7 24 h (3D lab): x=36.982654 cm | off=3.9822 mm | v=8.7222 um/s | max_off(10s)=10.0514 mm
+    Astra summary : x=36.982654 cm | off=3.9822 mm | v=8.7222 um/s | max_off(60s)=10.0514 mm  (lab-vs-car max diff = 8.88e-16 m)
+  P8 60 h (3D lab): x=59.923841 cm | off=2.0018 mm | v=0.3530 um/s
+    Astra summary : x=59.923841 cm | off=2.0018 mm | v=0.3530 um/s
+  P8 84 h (3D lab): x=59.839922 cm | off=3.2536 mm | v=0.1774 um/s | max_off(10s)=5.2699 mm
+    Astra summary : x=59.839922 cm | off=3.2536 mm | v=0.1774 um/s | max_off(60s)=5.2696 mm  (lab-vs-car max diff = 1.41e-11 m)
+
+[2] Separate Quadrature & Integrator Convergence Audit (P8 84 h, 3D Lab Frame):
+  Quadrature coarse (n_phi=24, step=120s)   : max 3D err vs (n_phi=96, 30s, 1e-12) = 2.234e-14 m
+  Quadrature medium (n_phi=48, step=120s)   : max 3D err vs (n_phi=96, 30s, 1e-12) = 2.260e-14 m
+  Quadrature fine   (n_phi=96, step=120s)   : max 3D err vs (n_phi=96, 30s, 1e-12) = 2.247e-14 m
+  Step coarse       (n_phi=48, step=300s)   : max 3D err vs (n_phi=96, 30s, 1e-12) = 1.541e-11 m
+  Step fine         (n_phi=48, step=30s)    : max 3D err vs (n_phi=96, 30s, 1e-12) = 2.914e-15 m
+
+[3] Falsification Controls (Same 60 cm / 60 h + 24 h Protocol, M = 50 kg, R_bore = 8 cm):
+  Control case                                   | t_end(h) | x_end(cm) |  off(mm) |  max_off | v_end(um/s) |    Outcome
+  Working 3-ring Paul trap (Astra baseline)      |    84.00 |    59.840 |    3.254 |    5.270 |      0.1774 |    CARRIED
+  Gravity OFF (zero-force control)               |    13.78 |     0.000 |   50.000 |   50.000 |      0.0000 |    SPILLED
+  Radii FROZEN at t=0 (R_c=12, R_f=45 cm)        |     3.01 |     0.053 |   50.000 |   50.000 |     17.1449 |    SPILLED
+  Radii FROZEN at t=T/2 (R_c=45, R_f=12 cm)      |     4.11 |    -4.819 |   50.000 |   50.000 |     28.3364 |    SPILLED
+  Radii FROZEN at midpoint (R=28.5 cm)           |     6.39 |     0.457 |   50.000 |   50.000 |      7.7387 |    SPILLED
+  Equal-mass 50 kg single ring at X(t)           |     1.00 |     0.002 |   50.000 |   50.000 |     51.7191 |    SPILLED
+  Equal-mass 50 kg 4-ring Maxwell at X(t)        |    13.42 |    -0.337 |   50.000 |   50.000 |      1.1257 |    SPILLED
+  Conventional 50 kg far-field tow (exact v0=0)  |    84.00 |    60.000 |    2.104 |    2.828 |      0.0037 |    CARRIED
+  Conventional 50 kg tow (+0.15 um/s transverse) |    84.00 |    60.001 |   43.442 |   43.442 |      0.1258 |    CARRIED
+  Working Paul trap (+0.15 um/s transverse!)     |    84.00 |    59.840 |    3.215 |    5.628 |      0.2659 |    CARRIED
+  Working Paul trap HELD STATIONARY (X=0)        |    84.00 |     0.000 |    2.832 |    3.713 |      0.0884 |    HELD @0
+
+[4] Capture from an INITIALLY QUIET Source Configuration (Distinct from Initial Loading):
+  naive_mid_ramp   (6 cyc = 11.7h, init |T|= 48.15 E): SPILLED at 6.4h
+  zero_dc_ramp     (4 cyc =  7.8h, init |T|=  0.02 E): CAPTURED & CARRIED (arr off=2.67mm, v=0.495um/s, max=5.08mm)
+  zero_dc_ramp     (8 cyc = 15.6h, init |T|=  0.02 E): CAPTURED & CARRIED (arr off=1.11mm, v=0.363um/s, max=5.18mm)

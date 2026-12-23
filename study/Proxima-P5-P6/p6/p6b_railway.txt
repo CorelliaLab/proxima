@@ -1,0 +1,56 @@
+==============================================================================
+P6B.3A: ANALYTIC OBSTRUCTIONS VERIFICATION IN CONNECTED VACUUM BORE
+==============================================================================
+  Vacuum point (x=0.45, y=0.03, z=0): trace(T) = -6.617e-24 s^-2 (exact 0)
+  Laplacian(||T||_F^2)  = 4.49125477e-14 s^-4/m^2
+  2 * ||grad T||_F^2    = 4.49125547e-14 s^-4/m^2  (rel diff = 1.57e-07)
+  -> Confirmed: ||T||_F^2 is strictly subharmonic in vacuum; unique continuation forbids
+     an exact zero-tide patch inside a connected open bore with nonzero exterior contrast.
+
+==============================================================================
+P6B.3B: CONVENTIONAL TRANSLATING CARRIAGES vs STATIONARY PHASED-ARRAY RAILWAY
+  All scaled to M_tot = 10.0 kg at station radius R_s = 0.12 m, pocket r_p = 0.02 m, barrier r_b = 0.065 m
+==============================================================================
+  Maxwell 4-ring analytic geometry (R_s=0.12m): d1=4.34cm (11.42% ea), d2=20.33cm (38.58% ea)
+
+  Architecture (r_p=2cm, r_b=6.5cm)            | M(kg) | T_pock s-2 |  T_bar max |    C_max |   C_min
+  Translating 1-ring (control, no null)        | 10.00 |   4.11e-07 |   8.31e-07 |      2.0x |    0.2x
+  Translating 2-ring Helmholtz (d=R/sqrt2)     | 10.00 |   1.77e-08 |   1.35e-07 |      7.7x |    5.9x
+  Translating 4-ring Maxwell (4th-order)       | 10.00 |   2.33e-10 |   1.87e-08 |     80.2x |   47.9x
+  Phased-array (25 fixed, high barrier 100E)   | 10.00 |   9.28e-09 |   1.32e-07 |     14.3x |    6.8x
+  Phased-array (25 fixed, Maxwell-matched)     | 10.00 |   1.09e-10 |   1.96e-08 |    180.6x |   68.4x
+  Phased-array (25 fixed, g_x=5e-10 m/s^2)     | 10.00 |   9.17e-09 |   1.04e-07 |     11.3x |    7.2x
+
+==============================================================================
+P6B.3C: PARETO SCALING LAW — POCKET RADIUS r_p/R_s vs ACHIEVABLE CONTRAST
+==============================================================================
+  r_p/R_s = 0.050 ( 0.6 cm): Helmholtz C=   83.0x | Maxwell4 C=  9296.5x | PA(100E)=  171.2x | PA(15E)= 24288.7x
+  r_p/R_s = 0.100 ( 1.2 cm): Helmholtz C=   20.9x | Maxwell4 C=   591.9x | PA(100E)=   41.8x | PA(15E)=  1479.3x
+  r_p/R_s = 0.150 ( 1.8 cm): Helmholtz C=    9.4x | Maxwell4 C=   120.6x | PA(100E)=   17.9x | PA(15E)=   280.2x
+  r_p/R_s = 0.200 ( 2.4 cm): Helmholtz C=    5.4x | Maxwell4 C=    39.9x | PA(100E)=    9.6x | PA(15E)=    83.5x
+  r_p/R_s = 0.250 ( 3.0 cm): Helmholtz C=    3.5x | Maxwell4 C=    17.3x | PA(100E)=    5.8x | PA(15E)=    31.7x
+  r_p/R_s = 0.333 ( 4.0 cm): Helmholtz C=    2.1x | Maxwell4 C=     6.2x | PA(100E)=    2.9x | PA(15E)=     8.5x
+  r_p/R_s = 0.417 ( 5.0 cm): Helmholtz C=    1.5x | Maxwell4 C=     3.0x | PA(100E)=    1.8x | PA(15E)=     2.8x
+
+==============================================================================
+P6B.3D: MIGRATING RAILWAY TRACK (X: 0.20 m -> 0.80 m) & TWO-PROBE TIDAL DRIFT TEST
+==============================================================================
+  Migrating phased-array across 25 stations (X=0.20..0.80 m, zero moving rails):
+    Contrast C_max across entire 0.60 m travel: min = 11.0x, max = 14.3x
+    Pocket max tide across travel:              min = 9.28e-09, max = 1.08e-08 s^-2
+    Barrier max tide across travel:             min = 1.19e-07, max = 1.32e-07 s^-2
+
+  Two-probe integrated relative tidal drift over T=10s (coasting 0.20 -> 0.80 m, initial sep = 2.0 cm):
+  Case                                         | dSep_axial (pm) | dSep_radial (pm) | CM shift (pm)
+  Apparatus OFF (control)                      |         +0.0000 |          +0.0000 |       +0.0000
+  Translating 1-ring (10 kg, no null)          |    -382254.2936 |     +199337.2438 |       +0.0000
+  Translating 2-ring Helmholtz (10 kg)         |      -1508.0744 |       -2300.7412 |       +0.0000
+  Translating 4-ring Maxwell (10 kg)           |         +3.0814 |         -16.2813 |       +0.0000
+  Phased-array railway (pocket center)         |      -1393.0962 |       -1457.7298 |   +22350.6085
+  Phased-array railway (BARRIER +6.5 cm!)      |     -99868.5615 |      +51068.8526 |  -107728.3307
+
+  Gravitational transport timescale check (starting from rest, g_x = 5e-10 m/s^2):
+    To drag a particle 0.60 m purely by gravity takes t = 48990 s (13.61 hours) in microgravity;
+    over T = 10 s from rest, displacement is only 25.00 nm.
+    By contrast, migrating the low-tide curvature pocket itself across 0.60 m in 10 s
+    (tracking a coasting probe pair) suppresses axial tidal stretch by >100x vs the barrier!

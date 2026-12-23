@@ -1,0 +1,46 @@
+arrival|Estimates arrival as the duration of the trip changes.
+H|Evaluates the field at a point in the plane for the plot.
+ext|Calculates the field contribution outside the ring.
+margin|Checks how much room remains before a source weight becomes unacceptable.
+grad|Calculates the slope of the potential at the test point.
+trace_null|Traces a light ray to test its arrival.
+rn|Updates a light ray as it travels through the model.
+sym|Combines samples for the symmetry comparison in the figure.
+hb|Evaluates a reference emitter for a consistency check.
+integrate_twice|Turns acceleration into velocity and then displacement.
+ext_W|Evaluates the exterior contribution for a chosen orientation.
+f2|Calculates the lowest spatial variation that the rings must balance.
+f4|Calculates the next correction beyond the leading variation.
+T_at_3d|Measures differential pull at a point in three dimensions.
+run_two_probes|Tracks whether two nearby particles stay together.
+acc_at|Computes acceleration at a specified probe location.
+get_cfg|Selects the saved run for one configuration.
+get_lp|Retrieves the optimized ballast schedule for the plot.
+offset_indices|Locates the entries belonging to each time step in the joint schedule.
+lp_warm_start|Gives the optimizer an initial feasible candidate to improve.
+solve_step|Chooses the next mechanical setting while respecting motion limits.
+tilted_pair_T|Combines the differential pull from a tilted pair of rings.
+max_lam|Finds the strongest direction of stretching or squeezing.
+get_field|Looks up the force pattern used to test a particle path.
+resid|Measures how far the proposed ring settings miss their target.
+track_fn|Supplies the carriage position and motion for the selected control run.
+tow_ring_x|Sets the position of the ring used to tow the particle.
+ramp_eta|Turns on the oscillation gradually.
+int_ss|Accumulates the smooth change in speed to calculate distance.
+paul_radii_pre_p2|Computes the ring sizes before the second braking pulse.
+carriage_and_rings|Returns the moving carriage and source arrangement at a given time.
+rb1|Tracks the particle through the first braking pulse.
+rb2|Tracks the particle through the second braking pulse.
+dc_txx|Measures the steady part of the differential pull along the track.
+radii_at_u|Looks up ring sizes at a chosen point in the cycle.
+mean_f4|Averages the higher-order field correction over one cycle.
+gerlich_rings|Places the rings for the low-disturbance trap.
+octa_masses|Positions the eight steering weights for a feedback update.
+ref_x|Supplies the desired position along the route.
+make_p_fn|Creates a time-dependent ring schedule for comparison.
+fn|Returns the ring arrangement for a particular time.
+log_ring|Records the measured properties of one ring configuration.
+fixed_railway_rings|Sets the radii of the stationary track’s rings as the pattern advances.
+eval_|Evaluates the proposed field geometry against the control target.
+eval1|Evaluates the first tilted-ring contribution.
+eval2|Evaluates the second tilted-ring contribution.

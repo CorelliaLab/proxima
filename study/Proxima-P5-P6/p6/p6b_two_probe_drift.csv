@@ -1,0 +1,7 @@
+case,dsep_axial_m,dsep_radial_m,cm_shift_m
+Apparatus OFF (control),0.0,0.0,0.0
+"Translating 1-ring (10 kg, no null)",-3.8225429362451213e-07,1.9933724375309492e-07,0.0
+Translating 2-ring Helmholtz (10 kg),-1.5080744049378314e-09,-2.300741236416215e-09,0.0
+Translating 4-ring Maxwell (10 kg),3.0813684936958907e-12,-1.628127840880289e-11,0.0
+Phased-array railway (pocket center),-1.3930961592634183e-09,-1.4577298396156735e-09,2.235060845602599e-08
+Phased-array railway (BARRIER +6.5 cm!),-9.986856147614631e-08,5.1068852601615644e-08,-1.0772833072304755e-07

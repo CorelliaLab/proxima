@@ -1,0 +1,64 @@
+========================================================================================
+P6E.1 — STATIONARY GRADIOMETER 'M-CURVE' SIGNATURES & FINITE-BASELINE SMEARING
+========================================================================================
+  Source Architecture (point gradiometer at x=0.50 m)      | |T|_val(E) | |T|_bar(E) |  Peak/Val |  dT_pp(E)
+  Control: Single Ring (10 kg, NO pocket)                  |    386.244 |     230.85 |      0.6x |    464.38
+  Counter-Balanced 4-Ring Maxwell (10+10 kg, R_cw=0.45m)   |      0.000 |      24.04 | 24037698.1x |    153.01
+  Conserved Radial-Iris (1 kg/st, 25 kg tot, Rmax=0.50m)   |      0.429 |      50.57 |    117.8x |     67.78
+  Conserved Radial-Iris (2 kg/st, 50 kg tot, Rmax=0.50m)   |      1.564 |     108.92 |     69.6x |    146.06
+  Coupled Smooth-LP Phased Array (10 kg, dM<=4kg, 100E)    |      3.545 |     142.13 |     40.1x |    190.93
+
+  Finite Gradiometer Baseline Smearing (at R_min = 0.12 m; note exact invariance under L->a*L, M->a^3*M):
+  L_base (cm) |  L/r_p | CB-Maxwell Val(E) | CB-Maxwell Bar(E) | Iris-2kg Val(E) | Iris-2kg Bar(E)
+          0.0 |   0.00 |             0.000 |             24.04 |           1.564 |          108.92
+          1.0 |   0.50 |             0.000 |             23.91 |           1.434 |          108.72
+          2.0 |   1.00 |             0.003 |             23.52 |           1.044 |          108.14
+          4.0 |   2.00 |             0.048 |             21.98 |           0.515 |          106.09
+          8.0 |   4.00 |             0.656 |             24.32 |           6.718 |           98.74
+         12.0 |   6.00 |             2.604 |             32.12 |          16.752 |           88.07
+
+========================================================================================
+P6E.2 — PUBLISHED GRADIOMETER NOISE FLOORS & COHERENT INTEGRATION TIMES (SNR = 10)
+========================================================================================
+  Reference amplitudes: CB-Maxwell bar=24.0 E | Iris-2kg bar=108.9 E | Pocket 2.0 E resolution
+  Instrument (published floor)                       | ASD(E/rtHz) |  T10(CB-MW) |  T10(Iris2) | T10(2E res) |               Tier
+  Cryogenic SGG (Moody-Paik, RSI 2002 / PRA 2017)    |    2.00e-04 |      0.0 us |      0.0 us |      2.0 us | Natl metrology / space
+  Lockheed Martin / Bell FTG+ (next-gen goal)        |    5.00e-01 |     86.5 ms |      4.2 ms |    12.50 s  | Airborne / precision
+  Lockheed Martin eFTG (commercial airborne)         |    3.00e+00 |     3.12 s  |    151.7 ms |     7.50 m  | Commercial / geo lab
+  MEMS seesaw gravity gradiometer (target, 2016)     |    1.00e+01 |    34.61 s  |     1.69 s  |     1.39 hr | University MEMS lab
+  Cold-atom gradiometer (horizontal lab AGG)         |    6.00e+01 |    20.77 m  |     1.01 m  |      2.1 d  | University AMO lab
+  Dual-MEMS gravimeter pair (1.2 uGal/rtHz, L=4cm)   |    4.24e+02 |    17.29 hr |    50.51 m  |    104.0 d  | Top-end MEMS bench
+  Mobile / UAV atom gradiometer (Birmingham)         |    4.70e+02 |    21.24 hr |     1.03 hr |    127.8 d  |   Field mobile AMO
+  DIY dual-accelerometer pair (1e-6 m/s2/rtHz, 4cm)  |    3.54e+04 |  1.4e+01 yr |    243.9 d  |  2.0e+03 yr | Personal home bench
+
+  GEOMETRIC SCALE-INVARIANCE NOTE:
+    Scaling all lengths by alpha (R_min -> alpha*0.12 m, pocket -> alpha*2 cm) and
+    all masses by alpha^3 keeps ALL tidal gradients (T ~ G*M/R^3) IDENTICAL while
+    enlarging the pocket diameter to match commercial 10-20 cm gradiometer baselines.
+    Example: alpha = 2.5 => R_min = 0.30 m, pocket diameter = 10 cm, M_active = 156 kg.
+
+========================================================================================
+P6E.3 — MECHANICAL RECOIL, TILT, ROTATION & CMRR SYSTEMATICS BUDGET
+========================================================================================
+  Spurious synchronous tidal gradients for L_base = 4 cm (target barrier signal: 24 - 109 E):
+    Unbalanced 10 kg Maxwell (shared 100 kg bench, CMRR=1e4): a=3.77e-03 m/s^2 -> T_spur =  9.425e+03 E  [CATASTROPHIC]
+    Unbalanced 10 kg Maxwell (10t slab, CMRR=1e6 eFTG)      : a=3.77e-05 m/s^2 -> T_spur =  9.425e-01 E  [Marginal]
+    Counter-Balanced Maxwell 0.1% err (10t slab, CMRR=1e6)  : a=3.77e-08 m/s^2 -> T_spur =  9.425e-04 E  [Clean]
+    Radial-Iris 0.1% err (10t slab, CMRR=1e6, cross-axis)   : a=3.00e-09 m/s^2 -> T_spur =  7.500e-05 E  [Negligible]
+    Radial-Iris 0.1% err (10t slab, CMRR=1e9 SGG)           : a=3.00e-09 m/s^2 -> T_spur =  7.500e-08 E  [Ultra-clean]
+
+  Rotational & Earth-Gradient Tilt Couplings (Why Gradiometry Crushes Single Gravimetry):
+    Lab quiet pier (level 1 mrad, rock 1 urad @ 0.05 Hz)  : T_cent=9.87e-05 E | T_Earth_tilt=9.263e-06 E (vs single-grav 9.81e-06 m/s^2!)
+    Typical bench (level 1 mrad, rock 10 urad @ 0.05 Hz)  : T_cent=9.87e-03 E | T_Earth_tilt=9.304e-05 E (vs single-grav 9.81e-05 m/s^2!)
+    Noisy table (level 5 mrad, rock 100 urad @ 0.10 Hz)   : T_cent=3.95e+00 E | T_Earth_tilt=4.675e-03 E (vs single-grav 9.81e-04 m/s^2!)
+
+  GO / NO-GO EXPERIMENTAL VERDICT:
+    1. Personal / Home Bench (DIY MEMS/accels, ~424-35,000 E/rtHz): NO-GO for Newtonian gravity.
+       Integration time to resolve a 2 E low-tide pocket exceeds months-to-millennia -> pivot to
+       analogue (EM/acoustic/optical) if a personal benchtop build is required.
+    2. University Metrology Lab (eFTG 3 E/rtHz, MEMS-gradiometer 10 E/rtHz, or SGG 2e-4 E/rtHz):
+       CONDITIONALLY GO for demonstrating a migrating Newtonian low-tide pocket ('M-curve')
+       via a Conserved 6-Piston Radial-Iris or Counter-Balanced 4-Ring Maxwell carriage.
+       (Requires alpha ~ 2.5x geometric scaling if paired with a 10-20 cm baseline gradiometer.)
+    3. Dynamic 3D Particle Confinement / Transport: NO-GO terrestrially (10^10x below 1 g);
+       strictly a drag-free space / microgravity regime (escape speed ~ 0.7-2.1 um/s, multi-hour travel).

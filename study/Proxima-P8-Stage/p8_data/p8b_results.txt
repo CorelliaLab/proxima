@@ -1,0 +1,59 @@
+==========================================================================================
+P8B.1 — STANDALONE WITHDRAWAL IMPULSE & PARKING DISTANCE STUDY (50 kg, R_retract=0.45 m)
+==========================================================================================
+
+  [A] Intact One-Sided Withdrawal (50 kg carriage from X=0.60 m to X=0.60-D_w, particle at rest):
+   D_w (m) | v_w (m/s) | T_w (min) | |dv|_w (um/s) |  dv_analyt | 24h dr (mm) | Res pull (mm)
+      0.60 |      0.05 |      0.37 |       0.07787 |        nan |    1108.922 |     1102.1852
+    120.60 |      0.01 |    201.17 |       0.70631 |    0.74159 |      70.242 |        0.8568
+    120.60 |      0.05 |     40.37 |       0.14326 |    0.14832 |      13.648 |        0.8565
+    120.60 |      0.10 |     20.27 |       0.07453 |    0.07416 |       7.520 |        0.8564
+    120.60 |      0.25 |      8.21 |       0.03555 |    0.02966 |       4.193 |        0.8564
+    120.60 |      0.50 |      4.19 |       0.02325 |    0.01483 |       3.202 |        0.8564
+    120.60 |      1.00 |      2.18 |       0.01673 |    0.00742 |       2.706 |        0.8564
+
+  [B] Symmetric Split Withdrawal (25 kg to -D_w, 25 kg to +D_w — ZERO RECOIL, particle at (0.601, 1mm, 1mm)):
+   D_w (m) | v_w (m/s) | T_w (min) | |dv|_w (um/s) | 24h dr (mm) | Res pull (mm)
+      2.00 |      0.05 |      0.83 |       0.00004 |       4.243 |        3.5024
+      5.00 |      0.05 |      1.83 |       0.00003 |       1.751 |        0.2240
+      8.00 |      0.01 |     13.50 |       0.00036 |       1.735 |        0.0567
+      8.00 |      0.05 |      2.83 |       0.00003 |       1.733 |        0.0564
+      8.00 |      0.20 |      0.83 |       0.00007 |       1.733 |        0.0564
+     12.00 |      0.05 |      4.17 |       0.00003 |       1.732 |        0.0170
+
+==========================================================================================
+P8B.2 — FULL END-TO-END DELIVERY + FINITE WITHDRAWAL + 24 h POST-RELEASE SCORECARD
+==========================================================================================
+  Optimizing open-loop turning-point & two-pulse separatrix brake (Astra initial loading)...
+    Best turning-point release : t_tp = 62.4181 h
+    Two-pulse separatrix brake : P1=(t1=64.1903h, tau1=3600.0s) | P2=(t2=74.7857h, tau2=5399.9s)
+  Optimizing open-loop two-pulse brake for QUIET-START capture (4-cycle zero-DC ramp from static park)...
+    Quiet-start 2-pulse brake  : P1=(t1=64.1911h, tau1=3600.0s) | P2=(t2=67.9269h, tau2=2568.3s) (+7.81h ramp)
+
+  Protocol                                       |  TrMax | HOff_r |  HOff_v | 24hMax | ResPul | T/H/R/P
+  (Targets: <=20mm | <=2mm & <=0.05um/s | <=10mm | <1mm) |   (mm) |   (mm) |  (um/s) |   (mm) |   (mm) |   Pass?
+  B1: Raw 60 h release + intact W1 (-120 m)      |   5.27 |  2.002 |  0.3530 | 34.315 | 0.8566 |    PFFP
+  B2: Turning-point release + intact W1 (-120 m) |   5.27 |  3.271 |  0.0106 |  6.205 | 0.8564 |    PFPP
+  B3: Adiabatic zero-DC ramp-down (8 cyc) + W1   |   5.59 |  5.607 |  0.2553 | 29.516 | 0.8565 |    PFFP
+  B4-1P: Single-pulse radial brake + intact W1   |   5.27 |  2.178 |  0.0504 |  5.254 | 0.8564 |    PFPP
+  B4-W1: 2-Pulse brake + INTACT HOME (-120 m)    |  18.55 |  1.017 |  0.0134 |  1.966 | 0.8564 |    PPPP
+  B4-W2: 2-Pulse brake + SPLIT PARK (+-8 m)      |  18.55 |  1.017 |  0.0134 |  1.585 | 0.0307 |    PPPP
+  B4-Quiet: Quiet-start + 2-Pulse + INTACT HOME  |   5.08 |  0.180 |  0.0004 |  2.883 | 0.8564 |    PPPP
+
+==========================================================================================
+P8B.3 — INDEPENDENTLY EVOLVED RECEIVER & REFERENCE MASS AUDIT
+==========================================================================================
+  (A) Unclamped free target at (0.60, 0, 0) from t=0:
+      DISPLACED by 850.42 cm at T_final (max excursion 850.42 cm)!
+      -> An unanchored free target at (0.60, 0, 0) is pulled strongly toward the approaching
+         50 kg carriage over 60 h; the target must be station-kept or referenced against a distant frame.
+  (B) Distant free-floating inertial beacon at (+120, 0, 0) m from t=0:
+      Beacon drift over 100.4 h = 14.5421 mm (v = 0.06907 um/s)
+      Particle 24 h final error vs fixed inertial target: 1.966 mm
+      Particle 24 h final error vs evolved distant beacon: 12.914 mm
+  (C) Post-withdrawal co-located passive tungsten receiver at (0.60, 0, 0) (24 h mutual evolution):
+      Analytic gravitational capture threshold at r=1.02 mm, v=0.0099 um/s: m_cap ~ 0.74 ug
+      1 ug witness           (R=0.023 mm): rx moved 0.950 mm | sep = 0.886 mm | BOUND_GRAV_ORBIT (catcher)
+      0.1 mg micro-sphere    (R=0.107 mm): rx moved 0.024 mm | sep = 0.107 mm | SURFACE_CAPTURE (at +3.83 h)
+      10 mg sphere           (R=0.498 mm): rx moved 0.000 mm | sep = 0.498 mm | SURFACE_CAPTURE (at +0.32 h)
+      1.0 g tungsten catcher (R=2.313 mm): rx moved 0.856 mm | sep = 2.313 mm | SURFACE_CAPTURE_AT_DEPLOY

@@ -1,0 +1,9 @@
+instrument,asd_E_rthz,baseline,band,lab_tier,T_snr10_cb_maxwell_s,T_snr10_iris2_s,T_snr10_lp100_s,T_snr10_2E_pocket_s
+"Cryogenic SGG (Moody-Paik, RSI 2002 / PRA 2017)",0.0002,11-20 cm,0.1-100 mHz,Natl metrology / space,1.3845359384927483e-08,6.743152142113319e-10,3.9603867534500897e-10,2e-06
+Lockheed Martin / Bell FTG+ (next-gen goal),0.5,15-20 cm,0.1 mHz-5 Hz,Airborne / precision,0.0865334961557968,0.004214470088820824,0.0024752417209063056,12.5
+Lockheed Martin eFTG (commercial airborne),3.0,15-20 cm,1 mHz-1 Hz,Commercial / geo lab,3.115205861608684,0.15172092319754968,0.08910870195262702,450.0
+"MEMS seesaw gravity gradiometer (target, 2016)",10.0,1-2 cm,0.01-1 Hz,University MEMS lab,34.613398462318706,1.6857880355283297,0.9900966883625224,5000.0
+Cold-atom gradiometer (horizontal lab AGG),60.0,10-50 cm,0.1-1 Hz,University AMO lab,1246.0823446434736,60.68836927901987,35.643480781050805,180000.0
+"Dual-MEMS gravimeter pair (1.2 uGal/rtHz, L=4cm)",424.0,4 cm,0.01-1 Hz,Top-end MEMS bench,62226.58321961809,3030.6422987514097,1779.9562224706083,8988800.0
+Mobile / UAV atom gradiometer (Birmingham),470.0,20-50 cm,0.1-1 Hz,Field mobile AMO,76460.99720326204,3723.9057704820807,2187.1235845928113,11045000.0
+"DIY dual-accelerometer pair (1e-6 m/s2/rtHz, 4cm)",35355.0,4 cm,0.01-10 Hz,Personal home bench,432659182.2167025,21071946.2764226,12375971.228850495,62498801250.0

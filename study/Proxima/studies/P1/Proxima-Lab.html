@@ -1,0 +1,54 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Proxima · Signal lab</title>
+<style>
+*{box-sizing:border-box}body{background:#081827;color:#ecf6fc;font:16px/1.5 system-ui;margin:0}main{max-width:970px;margin:auto;padding:4vw}small,label{color:#97c2ce;letter-spacing:.05em}h1{font:normal clamp(32px,6vw,57px) Georgia;margin:12px 0}header,section,nav{display:flex;flex-wrap:wrap;align-items:center;gap:16px}section{border-block:1px solid #264055;padding:16px 0;margin:18px 0}section>*{flex:auto}strong{display:block;font-size:20px;font-weight:500}canvas{width:100%;display:block}button{font:inherit;background:#194056;color:white;border:0;border-radius:6px;padding:9px 14px;cursor:pointer}button:first-child{background:#76edce;color:#102136}input{accent-color:#76edce;vertical-align:middle}#time{flex:1;min-width:90px}p{max-width:76ch;color:#bdd0de}b{color:#ffb479}summary{cursor:pointer}output{color:white}
+</style><main>
+<small>PROXIMA &nbsp; / &nbsp; COMPUTATIONAL RELATIVITY &nbsp; 01</small>
+<h1>Can the pilot reach the bow?</h1>
+<p>Send a flash from the centre of a 10 m cabin. Follow both pulses in coordinates moving with the bubble. The shaded bands mark the wall.</p>
+<header><label>Cruise <output id=v></output><br><input type=range id=b min=0 max=4 step=.01 value=2></label><label>Wall <output id=w></output><br><input type=range id=d min=1 max=10 step=.5 value=4></label><label><input type=checkbox id=stopper> Preset braking at ct = 40 m</label></header>
+<section><div><small>FORWARD EXIT · ct</small><strong id=exitval></strong></div><div><small>CRUISE LIMIT</small><strong id=limit></strong></div><div><small>CRUISE SLICE ENERGY</small><strong id=e></strong></div></section>
+<canvas id=plot aria-label="Signal positions and spacetime graph"></canvas>
+<nav><button id=play>Play</button><button id=reset>Reset</button><input id=time aria-label="Elapsed ct" type=range min=0 max=80 step=.05 value=30><output id=now></output></nav>
+<p id=note></p><details><summary>What the model assumes</summary><p>Time is given as ct in metres. Divide by 0.299792458 to get nanoseconds. Green moves forward and orange moves aft. The graph clips rays beyond the display. In steady cruise the dotted line marks the forward limiting radius when one exists.</p><p>The axial equation is dξ/d(ct) = ±1 − β S, with S = 10u³ − 15u⁴ + 6u⁵ and u = (|ξ| − 10)/wall clipped to [0,1]. Braking multiplies β by 1 − S((ct − 40)/20). The whole metric is supplied. No controller or material is simulated. Energy integrates Eulerian density over the flat slice and is neither fuel nor ADM energy. The display uses RK4 at 0.01 m steps and linear exit interpolation. Close to a limit, rounding can hide the remaining gap. See the Python study for verification.</p></details></main>
+<script>
+const $=id=>document.getElementById(id),C=$('plot'),ctx=C.getContext('2d'),S=x=>x<=0?0:x>=1?1:x**3*(10+x*(-15+6*x)),h=.01
+let B,D,A,H,F,L,running=false,last=0
+function calc(){
+ B=+$('b').value;D=+$('d').value;A=$('stopper').checked;H=10+D
+ $('v').value=B.toFixed(2)+' c';$('w').value=D+' m'
+ let lo=0,hi=1;for(let i=0;i<55;i++){let m=(lo+hi)/2;if(S(m)*B<1)lo=m;else hi=m}
+ L=B===1?H:10+D*hi
+ $('limit').textContent=B>=1?L.toFixed(3)+' m':'None'
+ let I=10/7*((10+D/2)**2+D**2/44)/D
+ $('e').textContent=(-Math.pow(299792458,4)*B*B*I/(12*6.67430e-11)).toExponential(3)+' J'
+ let out=0
+ F=[1,-1].map(k=>{let arr=[0],x=0;let g=(t,y)=>k-B*(A?1-S((t-40)/20):1)*S((Math.abs(y)-10)/D)
+ for(let i=0;i<8000;i++){let t=i*h,a=g(t,x),b=g(t+h/2,x+h*a/2),c=g(t+h/2,x+h*b/2),d=g(t+h,x+h*c),y=x+h*(a+2*b+2*c+d)/6
+ if(k==1&&x<H&&y>=H&&!out)out=t+h*(H-x)/(y-x);arr.push(y);x=y}return arr})
+ $('exitval').textContent=!A&&B>=1?'No crossing':out?out.toFixed(3)+' m':'> 80 m'
+ $('note').textContent=(B<1?'Both signals can escape during cruise.':B===1?'The forward flash approaches the outer edge asymptotically.':'The forward flash cannot reach the outer edge in steady cruise.')+(A?' Braking is imposed everywhere on schedule. The pilot did not trigger it with this flash.':' Try preset braking to test whether the flash is released.')
+ draw()
+}
+function draw(){
+ let W=C.clientWidth,M=H+4,T=+$('time').value,X=x=>38+(W-52)*(x+M)/(2*M),Y=t=>112+t*2.75
+ C.width=W*2;C.height=720;ctx.scale(2,2);C.style.height='360px';ctx.font='12px system-ui';ctx.textAlign='center'
+ function line(x,y,z,w,c){ctx.strokeStyle=c;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(z,w);ctx.stroke()}
+ function txt(s,x,y){ctx.fillStyle='#bdd0de';ctx.fillText(s,x,y)}
+ for(let k of [-1,1]){ctx.fillStyle='#234357';for(let [y,l] of [[28,32],[112,220]])ctx.fillRect(X(10*k),y,X(k*H)-X(10*k),l);txt(k*H+' m',X(k*H),85)}
+ txt('Cabin',X(0),17);txt('0',X(0),85);txt('ct (m)',20,101)
+ for(let t=0;t<=80;t+=20){line(38,Y(t),W-14,Y(t),'#294051');txt(t,18,Y(t)+4)}
+ if(A){ctx.fillStyle='#ffb47919';ctx.fillRect(38,Y(40),W-52,55);txt('braking',X(-5),Y(52))}
+ if(B>=1){ctx.setLineDash([3,4]);line(X(L),112,X(L),Y(A?40:80),'#f7edce');ctx.setLineDash([])}
+ line(38,Y(T),W-14,Y(T),'#dbedf5')
+ F.forEach((arr,j)=>{let col=j?'#ffb479':'#76edce';ctx.lineWidth=2;ctx.beginPath()
+ for(let i=0;i<=8000&&Math.abs(arr[i])<=M;i+=5)ctx.lineTo(X(arr[i]),Y(i*h));ctx.strokeStyle=col;ctx.stroke();ctx.lineWidth=1
+ let x=arr[Math.round(T/h)];ctx.fillStyle=col;if(Math.abs(x)<=M){for(let y of [44,Y(T)]){ctx.beginPath();ctx.arc(X(x),y,5,0,7);ctx.fill()}}else ctx.fillText(j?'←':'→',X(j?-M:M),47)})
+ $('now').value='ct '+T.toFixed(1)+' m'
+}
+function halt(){running=false;$('play').textContent='Play'}
+function tick(t){if(!running)return;let v=+$('time').value+Math.min(.3,(t-last)*.008);last=t;$('time').value=v;draw();if(v>=80)halt();else requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(running)return halt();if(+$('time').value>=80)$('time').value=0;running=true;last=performance.now();$('play').textContent='Pause';requestAnimationFrame(tick)}
+$('reset').onclick=()=>{halt();$('time').value=0;draw()}
+for(let id of ['b','d','stopper'])$(id).oninput=calc
+$('time').oninput=draw;window.onresize=draw;calc()
+</script></html>

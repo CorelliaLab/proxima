@@ -1,0 +1,66 @@
+==============================================================================
+P6A.1: FRESH ANALYTIC VERIFICATION, SIGNED ATTENUATION & RIGID-BODY MECHANICS
+==============================================================================
+  Shell 1 interior g1           = +1.1123833333e-09 m/s^2
+  Shell 2 interior g2           = -1.3904791667e-10 m/s^2  (OPPOSES Shell 1 by -12.50%!)
+  Net interior g = g1*(1-(a1/a2)^3) = 9.7333541667e-10 m/s^2  (factor 0.8750)
+  Shell 1: CM_x = +1.6667 cm, internal centrifugal load at T=10s = 6.5797 mN
+  Shell 2: CM_x = -3.3333 cm, internal centrifugal load at T=10s = 6.5797 mN
+  Combined CM                   = [-1.15648232e-17  2.14618627e-19  1.12147162e-18] m (exact 0)
+  Inertia tensor max|I - I_iso*eye| = 9.714e-17 kg*m^2 (I_iso = 0.020000 kg*m^2)
+  Internal gravitational force between Shell 1 & Shell 2 = 1.3905e-10 N (balanced internally)
+
+  Coupled 3-body momentum balance check (free rotor vs fixed rotor, probe m=10 g, ext ref at x=0.35 m):
+    Probe inertial dy(T) = 15.4911 nm, Rotor recoil dy(T) = -0.1033 nm
+    Relative displacement (probe - rotor) = 15.5944 nm (factor 1 + m_p/M_tot = 1.006667)
+    Total linear momentum |P_tot(T)| = 7.090e-27 kg*m/s (exact conservation)
+
+==============================================================================
+P6A.2: PHASE, REVERSAL, UNMODULATED CONTROL & SMOOTH START/STOP TRANSIENT AUDIT
+==============================================================================
+  Step release (Astra, phi0=0, +omega)      : dr=(  +0.000,  +15.491) nm (|dr|= 15.491 nm), |v_end|=  0.000 nm/s
+  Step release (Astra, phi0=0, -omega)      : dr=(  +0.000,  -15.491) nm (|dr|= 15.491 nm), |v_end|=  0.000 nm/s
+  Step release (phi0=90 deg, +omega)        : dr=( -15.491,   +0.000) nm (|dr|= 15.491 nm), |v_end|=  0.000 nm/s
+  Unmodulated control (e1=e2=0)             : dr=(  +0.000,   +0.000) nm (|dr|=  0.000 nm), |v_end|=  0.000 nm/s
+  Smooth Hann envelope N=1 period           : dr=( -12.167,   +5.809) nm (|dr|= 13.482 nm), |v_end|=  2.433 nm/s
+  Smooth Hann envelope N=2 periods          : dr=(  +0.000,   -5.164) nm (|dr|=  5.164 nm), |v_end|=  0.000 nm/s
+  Smooth Hann envelope N=3 periods          : dr=(  -0.000,   -2.905) nm (|dr|=  2.905 nm), |v_end|=  0.000 nm/s
+  Smooth Hann envelope N=5 periods          : dr=(  +0.000,   -1.614) nm (|dr|=  1.614 nm), |v_end|=  0.000 nm/s
+  Smooth Hann envelope N=10 periods         : dr=(  -0.000,   -0.782) nm (|dr|=  0.782 nm), |v_end|=  0.000 nm/s
+  Smooth Hann envelope N=20 periods         : dr=(  +0.000,   -0.388) nm (|dr|=  0.388 nm), |v_end|=  0.000 nm/s
+  Motor spin-up/down (0 -> omega -> 0, 5T)  : dr=(+223.354,  +99.327) nm (|dr|=244.444 nm), |v_end|=  8.934 nm/s
+
+==============================================================================
+P6A.3: HEAD-TO-HEAD COMPARISON OF BALANCED SOURCES (EQUAL MASS 1.5 kg & ENVELOPE 0.20 m)
+==============================================================================
+  Source architecture                          |  M(kg) | g(0) nm/s2 | Tide(0) s-2 | Ext AC(0.35m)
+  Double thin shell (Astra, e=+-0.5)           |    1.5 |      0.973 |    3.63e-22 |      1.14e-24
+  Double thin shell (max e=+-1.0)              |    1.5 |      1.947 |    5.77e-22 |      1.14e-24
+  Balanced quadrupole (2x0.75 kg @ 0.10m)      |    1.5 |      0.000 |    2.00e-07 |      1.61e-10
+  Counterweighted rotor (1kg@0.1,-0.5kg@0.2)   |    1.5 |      5.840 |    1.42e-07 |      3.17e-10
+  Solid tungsten eccentric 2-shell (R_i=5cm)   |  495.7 |    231.748 |    0.00e+00 |      4.79e-11
+
+==============================================================================
+P6A.4: IMPERFECTION AUDIT — MACHINING TOLERANCES, DISCRETE MASSES & ACCESS PORTS
+==============================================================================
+  Ideal double shell                         | g0= 0.973 | Tide(0)=2.55e-22 | ExtAC/g=6.37e-16 | F_shake=   0.00 uN
+  Outer mass error +0.1%                     | g0= 0.973 | Tide(0)=2.47e-22 | ExtAC/g=5.33e-05 | F_shake=   6.58 uN
+  Outer mass error +1.0%                     | g0= 0.972 | Tide(0)=2.46e-22 | ExtAC/g=5.33e-04 | F_shake=  65.80 uN
+  Angular phase lag 0.1 deg                  | g0= 0.973 | Tide(0)=2.51e-22 | ExtAC/g=4.65e-05 | F_shake=  11.48 uN
+  Angular phase lag 1.0 deg                  | g0= 0.973 | Tide(0)=2.69e-22 | ExtAC/g=4.65e-04 | F_shake= 114.84 uN
+  Inner concentricity offset 0.1 mm          | g0= 0.973 | Tide(0)=4.86e-22 | ExtAC/g=3.20e-04 | F_shake=  39.48 uN
+  Inner concentricity offset 1.0 mm          | g0= 0.973 | Tide(0)=2.02e-22 | ExtAC/g=3.20e-03 | F_shake= 394.78 uN
+  Inner concentricity offset 5.0 mm          | g0= 0.973 | Tide(0)=4.86e-22 | ExtAC/g=1.61e-02 | F_shake=1973.92 uN
+  Polar access ports alpha=5 deg             | g0= 0.973 | Tide(0)=8.34e-10 | ExtAC/g=9.83e-07 | F_shake=   0.00 uN
+  Polar access ports alpha=15 deg            | g0= 0.972 | Tide(0)=4.38e-09 | ExtAC/g=3.07e-05 | F_shake=   0.00 uN
+  Polar 10 deg + equatorial windows 10 deg   | g0= 0.973 | Tide(0)=1.92e-09 | ExtAC/g=1.16e-05 | F_shake=   0.00 uN
+
+  Discrete point-mass approximations of the double dipole shell:
+  Octahedron (N=6)         | g0/g_ideal=1.0000 | Tide(0)=0.00e+00 | Tide(5cm)=2.58e-07 | ExtAC/g=5.43e-02
+  Cube (N=8)               | g0/g_ideal=1.0000 | Tide(0)=1.34e-23 | Tide(5cm)=6.76e-08 | ExtAC/g=1.69e-02
+  Icosahedron (N=12)       | g0/g_ideal=1.0000 | Tide(0)=8.82e-25 | Tide(5cm)=5.18e-08 | ExtAC/g=5.25e-03
+  Dodecahedron (N=20)      | g0/g_ideal=1.0000 | Tide(0)=2.76e-23 | Tide(5cm)=2.98e-08 | ExtAC/g=1.49e-03
+  Fibonacci (N=32)         | g0/g_ideal=1.0104 | Tide(0)=9.82e-10 | Tide(5cm)=8.68e-09 | ExtAC/g=1.45e-03
+  Fibonacci (N=60)         | g0/g_ideal=0.9932 | Tide(0)=4.48e-10 | Tide(5cm)=7.63e-10 | ExtAC/g=1.22e-04
+  Fibonacci (N=120)        | g0/g_ideal=0.9968 | Tide(0)=1.23e-10 | Tide(5cm)=9.01e-11 | ExtAC/g=6.79e-06
+  Fibonacci (N=256)        | g0/g_ideal=0.9989 | Tide(0)=3.08e-11 | Tide(5cm)=3.41e-11 | ExtAC/g=2.66e-06

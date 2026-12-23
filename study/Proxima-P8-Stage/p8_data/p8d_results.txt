@@ -1,0 +1,206 @@
+Loaded P8B open-loop 2-pulse hero schedule: P1=(64.1903h, 3600.0s), P2=(74.7857h, 5399.9s)
+
+============================================================================================
+P8D.1 — SINGLE-PARAMETER SENSITIVITY SWEEPS (OPEN-LOOP 2-PULSE B4-W1 INTACT HOME)
+============================================================================================
+
+  Sweep: dt_rel_s
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+    -1800.000 |  18.55 |   5.57 |  1.3941 |  126.58 |  0.856 |  PFFP
+    -900.000 |  18.55 |   3.96 |  0.9286 |   84.58 |  0.856 |  PFFP
+    -300.000 |  18.55 |   2.36 |  0.4348 |   40.15 |  0.856 |  PFFP
+    -120.000 |  18.55 |   1.61 |  0.1946 |   18.58 |  0.856 |  PFFP
+     -60.000 |  18.55 |   1.33 |  0.1014 |   10.23 |  0.856 |  PFFP
+     -30.000 |  18.54 |   1.17 |  0.0527 |    5.89 |  0.856 |  PFPP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+      30.000 |  18.55 |   0.86 |  0.0549 |    4.07 |  0.856 |  PFPP
+      60.000 |  18.55 |   0.69 |  0.1087 |    8.78 |  0.856 |  PFPP
+     120.000 |  18.55 |   0.34 |  0.2227 |   18.97 |  0.856 |  PFFP
+     300.000 |  18.55 |   0.81 |  0.6009 |   52.92 |  0.856 |  PFFP
+     900.000 |  18.54 |   5.02 |  1.9801 |  176.79 |  0.856 |  PFFP
+    1800.000 |  18.54 |   9.56 |  3.4187 |  306.16 |  0.856 |  PFFP
+
+  Sweep: dtau_brk_s
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+    -600.000 |  18.54 |   1.04 |  0.0684 |    4.80 |  0.856 |  PFPP
+    -300.000 |  18.54 |   1.02 |  0.0366 |    2.30 |  0.856 |  PPPP
+    -120.000 |  18.54 |   1.02 |  0.0196 |    1.58 |  0.856 |  PPPP
+     -30.000 |  18.54 |   1.02 |  0.0141 |    1.81 |  0.856 |  PPPP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+      30.000 |  18.54 |   1.02 |  0.0135 |    2.15 |  0.856 |  PPPP
+     120.000 |  18.54 |   1.02 |  0.0178 |    2.80 |  0.856 |  PPPP
+     300.000 |  18.54 |   1.02 |  0.0342 |    4.32 |  0.856 |  PPPP
+     600.000 |  18.54 |   1.04 |  0.0660 |    7.10 |  0.856 |  PFPP
+
+  Sweep: domega_pct
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -2.000 |  14.80 |   1.28 |  0.6131 |   54.70 |  0.857 |  PFFP
+      -1.000 |  21.00 |   5.06 |  1.9525 |  173.44 |  0.857 |  FFFP
+      -0.500 |  19.99 |   3.44 |  1.3964 |  123.94 |  0.857 |  PFFP
+      -0.200 |  19.05 |   1.06 |  0.5571 |   49.75 |  0.857 |  PFFP
+      -0.100 |  18.78 |   0.60 |  0.2751 |   24.99 |  0.856 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.100 |  18.37 |   1.80 |  0.2912 |   25.01 |  0.856 |  PFFP
+       0.200 |  18.26 |   2.66 |  0.5742 |   50.13 |  0.856 |  PFFP
+       0.500 |  18.43 |   5.16 |  1.3410 |  119.42 |  0.856 |  PFFP
+       1.000 |  20.23 |   6.98 |  1.8394 |  165.41 |  0.856 |  FFFP
+       2.000 |  24.19 |   2.95 |  0.6219 |   48.78 |  0.856 |  FFFP
+
+  Sweep: dmc_pct
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -2.000 |  26.16 |  15.64 |  1.8647 |  156.31 |  0.854 |  FFFP
+      -1.000 |  16.64 |   5.39 |  1.4509 |  121.59 |  0.855 |  PFFP
+      -0.500 |  17.59 |   2.02 |  0.7491 |   61.63 |  0.856 |  PFFP
+      -0.200 |  18.17 |   0.79 |  0.3018 |   23.16 |  0.856 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.200 |  18.89 |   1.71 |  0.2699 |   26.18 |  0.857 |  PFFP
+       0.500 |  19.35 |   2.79 |  0.6672 |   60.70 |  0.857 |  PFFP
+       1.000 |  19.88 |   4.47 |  1.2783 |  114.34 |  0.858 |  PFFP
+       2.000 |  19.72 |   8.04 |  2.4702 |  221.50 |  0.859 |  PFFP
+
+  Sweep: dh_sym_mm
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -1.000 |  19.23 |   8.90 |  2.5710 |  231.57 |  0.857 |  PFFP
+      -0.500 |  19.75 |   4.65 |  1.1791 |  107.09 |  0.857 |  PFFP
+      -0.200 |  19.21 |   2.37 |  0.4380 |   41.11 |  0.856 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.200 |  17.66 |   0.63 |  0.4149 |   34.29 |  0.856 |  PFFP
+       0.500 |  16.01 |   2.41 |  0.9640 |   82.41 |  0.856 |  PFFP
+       1.000 |  13.66 |   5.69 |  1.6944 |  145.48 |  0.856 |  PFFP
+
+  Sweep: dh_asym_mm
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -1.000 |  22.66 |   7.81 |  1.5320 |  129.00 |  0.857 |  FFFP
+      -0.500 |  18.68 |   3.45 |  0.8697 |   74.99 |  0.857 |  PFFP
+      -0.200 |  18.55 |   1.63 |  0.3510 |   32.00 |  0.857 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.200 |  18.59 |   1.55 |  0.3810 |   28.92 |  0.856 |  PFFP
+       0.500 |  18.79 |   3.42 |  0.9154 |   73.38 |  0.856 |  PFFP
+       1.000 |  23.18 |   8.10 |  1.6141 |  130.85 |  0.856 |  FFFP
+
+  Sweep: dx0_mm
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -5.000 |  80.00 |  80.00 | 99.0000 |  999.00 | 999.000 |  FFFF
+      -2.000 |  35.21 |  20.60 |  1.6349 |  126.18 |  0.856 |  FFFP
+      -1.000 |  21.05 |   6.75 |  1.7425 |  142.59 |  0.856 |  FFFP
+      -0.500 |  18.79 |   2.89 |  0.9341 |   75.44 |  0.856 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.500 |  18.77 |   2.96 |  0.9055 |   78.55 |  0.857 |  PFFP
+       1.000 |  20.89 |   6.76 |  1.7111 |  145.29 |  0.857 |  FFFP
+       2.000 |  34.84 |  20.27 |  1.6670 |  133.42 |  0.857 |  FFFP
+       5.000 |  80.00 |  80.00 | 99.0000 |  999.00 | 999.000 |  FFFF
+
+  Sweep: dyz0_mm
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+       0.000 |   4.91 |   0.01 |  0.0227 |    0.89 |  0.856 |  PPPP
+       0.500 |   4.94 |   1.60 |  0.4275 |   38.67 |  0.856 |  PFFP
+       1.000 |   9.49 |   2.63 |  0.6718 |   60.92 |  0.856 |  PFFP
+       1.500 |  14.10 |   2.57 |  0.5712 |   52.15 |  0.856 |  PFFP
+       2.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       2.500 |  22.78 |   2.27 |  1.1204 |   99.47 |  0.856 |  FFFP
+       3.000 |  26.77 |   7.39 |  2.8226 |  252.28 |  0.856 |  FFFP
+       5.000 |  42.55 |  44.61 | 15.4376 | 1384.19 |  0.856 |  FFFP
+
+  Sweep: vx0_um_s
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+      -0.500 |  46.23 |  30.61 |  1.0150 |  116.17 |  0.857 |  FFFP
+      -0.200 |  22.00 |   7.53 |  1.8250 |  149.23 |  0.856 |  FFFP
+      -0.100 |  18.83 |   3.15 |  0.9939 |   80.38 |  0.856 |  PFFP
+      -0.050 |  18.62 |   1.69 |  0.5076 |   39.71 |  0.856 |  PFFP
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.050 |  18.60 |   1.74 |  0.4717 |   42.27 |  0.857 |  PFFP
+       0.100 |  18.78 |   3.10 |  0.9321 |   80.72 |  0.857 |  PFFP
+       0.200 |  20.84 |   6.82 |  1.6963 |  143.95 |  0.857 |  FFFP
+       0.500 |  35.24 |  20.68 |  1.5897 |  126.73 |  0.857 |  FFFP
+
+  Sweep: vy0_um_s
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.050 |  19.17 |   1.03 |  0.0983 |    8.74 |  0.856 |  PFPP
+       0.100 |  19.82 |   1.09 |  0.1915 |   17.00 |  0.856 |  PFFP
+       0.200 |  21.20 |   1.26 |  0.3798 |   33.70 |  0.856 |  FFFP
+       0.350 |  23.54 |   1.73 |  0.7481 |   66.41 |  0.856 |  FFFP
+       0.500 |  26.37 |   3.35 |  1.4496 |  129.08 |  0.856 |  FFFP
+
+  Sweep: T_bg_E
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.005 |  18.53 |   1.26 |  0.2580 |   24.52 |  0.859 |  PFFP
+       0.010 |  18.57 |   1.83 |  0.5298 |   47.66 |  0.862 |  PFFP
+       0.020 |  18.76 |   3.50 |  1.0644 |   93.77 |  0.867 |  PFFP
+       0.050 |  27.42 |  12.53 |  2.1398 |  184.89 |  0.884 |  FFFP
+       0.100 |  59.98 |  41.26 |  4.9049 |  531.09 |  0.908 |  FFFP
+       0.200 |  80.00 |  80.00 | 99.0000 |  999.00 | 999.000 |  FFFF
+       0.500 |  80.00 |  80.00 | 99.0000 |  999.00 | 999.000 |  FFFF
+       1.000 |  80.00 |  80.00 | 99.0000 |  999.00 | 999.000 |  FFFF
+
+  Sweep: a_bg_e12_ms2
+         val |  TrMax | HOff_r |  HOff_v |  24hMax | ResPul | Flags
+       0.000 |  18.54 |   1.02 |  0.0134 |    1.97 |  0.856 |  PPPP
+       0.100 |  18.54 |   1.02 |  0.0125 |    1.72 |  0.856 |  PPPP
+       0.500 |  18.54 |   1.02 |  0.0087 |    1.08 |  0.856 |  PPPP
+       1.000 |  18.54 |   1.02 |  0.0040 |    1.66 |  0.856 |  PPPP
+       2.500 |  18.55 |   1.02 |  0.0100 |    5.87 |  0.856 |  PPPP
+       5.000 |  18.55 |   1.04 |  0.0325 |   13.34 |  0.856 |  PPFP
+      10.000 |  18.55 |   1.08 |  0.0746 |   28.63 |  0.856 |  PFFP
+      30.000 |  18.55 |   1.35 |  0.1846 |   94.97 |  0.856 |  PFFP
+
+============================================================================================
+P8D.2 — COMBINED HELD-OUT MONTE CARLO (seed=202699, N=50 trials per regime)
+============================================================================================
+
+  [L1_DragFreeLab | OpenLoop_B4_W1] Delivered (all 4 criteria): 0/50 (0.0%)
+    Transit <=20mm: 38/50 | Handoff: 1/50 | 24h Release <=10mm: 1/50 | ResPull <1mm: 50/50 | Spilled: 0/50
+    24 h max drift: median=74.21 mm, 95th=148.38 mm | Worst: trial=35 flags=FFFP Tr=21.1mm H=(7.19mm,1.915um/s) 24h=167.93mm
+
+  [L1_DragFreeLab | ClosedLoop_Cubic_1um] Delivered (all 4 criteria): 50/50 (100.0%)
+    Transit <=20mm: 50/50 | Handoff: 50/50 | 24h Release <=10mm: 50/50 | ResPull <1mm: 50/50 | Spilled: 0/50
+    24 h max drift: median=2.76 mm, 95th=3.36 mm | Worst: trial=18 flags=PPPP Tr=2.8mm H=(0.00mm,0.001um/s) 24h=3.62mm
+
+  [L2_ModerateEng | OpenLoop_B4_W1] Delivered (all 4 criteria): 0/50 (0.0%)
+    Transit <=20mm: 4/50 | Handoff: 0/50 | 24h Release <=10mm: 0/50 | ResPull <1mm: 40/50 | Spilled: 10/50
+    24 h max drift: median=279.37 mm, 95th=999.00 mm | Worst: trial=43 flags=FFFP Tr=74.5mm H=(52.77mm,10.574um/s) 24h=1057.89mm
+
+  [L2_ModerateEng | ClosedLoop_Cubic_1um] Delivered (all 4 criteria): 50/50 (100.0%)
+    Transit <=20mm: 50/50 | Handoff: 50/50 | 24h Release <=10mm: 50/50 | ResPull <1mm: 50/50 | Spilled: 0/50
+    24 h max drift: median=4.14 mm, 95th=6.44 mm | Worst: trial=27 flags=PPPP Tr=2.9mm H=(0.01mm,0.000um/s) 24h=6.77mm
+
+============================================================================================
+P8D.3 — LIOUVILLE PHASE-SPACE VOLUME CONSERVATION TEST (OPEN-LOOP vs CLOSED-LOOP)
+============================================================================================
+  Initial phase-space ellipse (dr = 0.25 mm, dv = 0.02 um/s):
+    Polygon area = 0.015529 mm*(um/s) | RMS emittance = 0.015708 mm*(um/s)
+  Open-Loop B4-W1 (Hamiltonian, zero dissipation):
+    (x, vx) at handoff : area = 0.015528 (ratio = 0.9999x!) | rms(dx)=1.055 mm, rms(dvx)=0.3557 um/s
+    (x, vx) at +24 h   : area = 0.015528 (ratio = 0.9999x!) | rms(dx)=29.843 mm, rms(dvx)=0.3565 um/s
+    (y, vy) at handoff : area = 0.015257 (ratio = 0.9825x!) | rms(dy)=0.278 mm, rms(dvy)=0.1067 um/s
+  Closed-Loop Cubic 3-Design Feedback (Non-Hamiltonian, optical sensing + actuation):
+    (x, vx) at +24 h   : RMS emittance = 0.000000 mm*(um/s) (COMPRESSION = 51437.4x!)
+                         rms(dx)=0.0226 mm, rms(dvx)=0.00026 um/s
+
+============================================================================================
+P8D.4 — AGENCY, REACTION FORCES, SELF-GRAVITY & MOVING CARRIAGE vs FIXED RAILWAY
+============================================================================================
+  [A] Center-of-Mass, External Reaction Forces & Energetics (M = 50 kg):
+    Transit (60 cm / 60 h)  : F_ext,peak = 3.712e-09 N | p_peak = 2.604e-04 N*s | E_k = 6.782e-10 J | M*dX = 30.0 kg*m
+    Intact Home (-120.6 m)  : F_ext,peak = 4.688 N | p_peak = 25.00 N*s | E_k = 6.250 J | M*dX = 6030.0 kg*m
+    Split Park (+-8 m)      : F_ext,net = 0.000 N (ZERO RECOIL!) | F_int = 0.2344 N | E_k = 0.0625 J | M*dX = 0.0 kg*m
+    Internal self-gravity   : max F_axial(flank-flank) = 2.696e-07 N | cycle dU_mut = 4.175e-08 J
+    Radial iris inertia     : peak M_f*A*Omega^2 = 2.966e-06 N (internal radial hoop force)
+    Test particle (1 mg)    : peak E_k = 1.356e-17 J (ratio E_part / E_withdraw = 2.17e-18)
+
+  [B] Moving Carriage vs Fixed Modulated Railway (Can a Fixed Station Track Both Carry AND Let Go?):
+    Configuration (all rings parked retracted at R=0.45 m)     | |g(0.60)| m/s2 | |T(0.60)| E | 24h pull(mm) | Lets Go?
+    Fixed Railway A (50 kg, 13 st on [-0.15, +0.75] m, asym)   |      3.253e-09 |      9.1866 |      688.238 |       NO
+    Fixed Railway B (225 kg, 15 st on [-0.15, +0.90] m, asym)  |      9.017e-09 |     39.4591 |      468.220 |       NO
+    Fixed Railway C (50 kg, 17 st SYMMETRIC [-0.60, +1.80] m)  |      7.921e-25 |      1.3471 |        5.682 |       NO
+    Fixed Railway D (250 kg, 17 st SYMMETRIC [-0.60, +1.80] m) |      3.638e-24 |      6.7356 |      104.975 |       NO
+    Moving Carriage W1 (50 kg, parked intact at -120.0 m)      |      2.294e-13 |      0.0000 |        0.856 |      YES
+    Moving Carriage W2 (50 kg, split park at 0.60 +- 8.0 m)    |      9.699e-27 |      0.0123 |        0.056 |      YES
+
+    Direct Fixed-Railway Traveling-Wave Transit Test (21 fixed rings, 50 kg total, [-0.20, +0.80] m):
+      Result: SPILLED at t = 2.11 h (x_part = 8.02 cm)
+      -> VERDICT (Astra line 72): ONLY the moving carriage (with physical withdrawal or symmetric
+         recoil-free split parking) achieves full delivery AND < 1 mm/day force-free release!
+
+=== P8D COMPLETE ===

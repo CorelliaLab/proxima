@@ -1,0 +1,9 @@
+systematic,force_N,accel_m_s2,spurious_T_E,assessment
+"Unbalanced 10 kg Maxwell (shared 100 kg bench, CMRR=1e4)",0.37699111843077515,0.0037699111843077517,9424.77796076938,CATASTROPHIC
+"Unbalanced 10 kg Maxwell (10t slab, CMRR=1e6 eFTG)",0.37699111843077515,3.7699111843077517e-05,0.9424777960769379,Marginal
+"Counter-Balanced Maxwell 0.1% err (10t slab, CMRR=1e6)",0.00037699111843077514,3.769911184307751e-08,0.0009424777960769378,Clean
+"Radial-Iris 0.1% err (10t slab, CMRR=1e6, cross-axis)",2.9999999999999997e-05,2.9999999999999996e-09,7.499999999999998e-05,Negligible
+"Radial-Iris 0.1% err (10t slab, CMRR=1e9 SGG)",2.9999999999999997e-05,2.9999999999999996e-09,7.499999999999998e-08,Ultra-clean
+"Lab quiet pier (level 1 mrad, rock 1 urad @ 0.05 Hz)",0.0,9.806649999999999e-06,9.869604401089358e-05,Tilt/Rot
+"Typical bench (level 1 mrad, rock 10 urad @ 0.05 Hz)",0.0,9.80665e-05,0.00986960440108936,Tilt/Rot
+"Noisy table (level 5 mrad, rock 100 urad @ 0.10 Hz)",0.0,0.000980665,3.9478417604357436,Tilt/Rot

@@ -1,0 +1,72 @@
+==============================================================================
+P6B.2A: EARTH FREE-FALL LIMIT & SUPPORTED TRANSDUCER TRANSFER FUNCTIONS
+==============================================================================
+  10 s free fall in Earth gravity falls:      490.33 m (impossible in 10 cm cavity!)
+  5 cm drop in 10 cm cavity lasts:            100.98 ms -> horizontal signal = 4.963 pm (3.20e-04 of 15.49 nm)
+
+  Symmetric torsion dumbbell inside uniform cavity:
+    Torque tau = m*(r_1 x g + r_2 x g) = m*(r_1 + r_2) x g = 0 identically for r_2 = -r_1!
+    -> Requires either: (a) simple/flexure pendulum (1 mass), (b) asymmetric torsion arm (m1*r1 != m2*r2),
+       (c) inside-vs-outside dumbbell straddling a port, or (d) cold-atom interferometer.
+
+  Transducer configuration                                             | x(base) nm | x(15kg W) nm
+  Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), drive f=0.10 Hz        |     0.1035 |       1.6554
+  Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), drive f=0.0127 Hz      |     0.0994 |       1.5897
+  Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), resonant f=0.498 Hz    |     9.9294 |     158.8697
+  Soft torsion (Westphal-like f0=3.59 mHz, Q=4.9), drive f=12.7 mHz    |   165.8102 |    2652.9639
+  Soft torsion (Westphal-like f0=3.59 mHz, Q=4.9), drive f=0.10 Hz     |     2.4686 |      39.4976
+  Cryo levitated resonator (Fuchs-like f0=4.8 Hz, Q=1e4), off-res 2 Hz |     0.0013 |       0.0207
+  Cryo levitated resonator (Fuchs-like f0=4.8 Hz, Q=1e4), detuned 10 mHz |     0.2570 |       4.1122
+
+==============================================================================
+P6B.2B: PUBLISHED DETECTOR NOISE FLOORS & INTEGRATION TIME TO SNR = 5
+==============================================================================
+  Instrument (published floor)                           | ASD m/s2/rtHz | T(SNR=5) base | T(SNR=5) 15kgW
+  MEMS gravimeter (Middlemiss et al., Nature 2016)       |      4.00e-07 |        97.7 d |        9.16 hr
+  Linear-spring MEMS gravimeter (modern, 2024)           |      1.20e-08 |       2.11 hr |        29.69 s
+  Mobile cold-atom gravimeter (Freier 2016 / Birmingham) |      3.70e-07 |        83.6 d |        7.84 hr
+  Lab cold-atom gravimeter (Hu 2013 / BEC ~42 nGal)      |      4.20e-08 |         1.1 d |       6.06 min
+  Torsion pendulum (Westphal et al., Nature 2021, night) |      4.20e-09 |     15.52 min |         3.64 s
+  Cryo levitated magnet (Fuchs et al., Sci. Adv. 2024)   |      1.16e-09 |      1.18 min |         0.28 s
+  Superconducting gravimeter (GWR iGrav benchmark)       |      3.00e-09 |      7.92 min |         1.86 s
+  Space drag-free (LISA Pathfinder, Armano PRL 2018)     |      1.74e-15 |        0.00 s |         0.00 s
+
+==============================================================================
+P6B.2C: SYSTEMATIC & FALSE-POSITIVE BUDGET (AT f = 0.10 Hz vs 12.7 mHz)
+==============================================================================
+
+  Band: 0.10 Hz (T=10s, MICROSEISM PEAK)
+    Signal g_base (1.5 kg)                  = 9.73e-10 m/s^2
+    Bearing shake (10 um CM, shared bench)  = 5.98e-10 m/s^2 (6.14e-01x signal)
+    Bearing shake (10 um CM, 10t floor)     = 5.92e-10 m/s^2 (6.08e-01x signal)
+    1 nrad synchronous table tilt           = 9.81e-09 m/s^2 (1.01e+01x signal!)
+    Earth vert gradient x 1 mm offset       = 3.09e-09 m/s^2 (3.17e+00x signal)
+    Unshielded 10 pC in 10 mV/10cm patch    = 1.00e-09 m/s^2 (1.03e+00x signal!)
+    10 nT rotating magnetic gradient (Au)   = 5.97e-15 m/s^2 (6.13e-06x signal)
+
+  Band: 12.7 mHz (T=78.7s, Westphal band)
+    Signal g_base (1.5 kg)                  = 9.73e-10 m/s^2
+    Bearing shake (10 um CM, shared bench)  = 1.54e-13 m/s^2 (1.58e-04x signal)
+    Bearing shake (10 um CM, 10t floor)     = 9.55e-12 m/s^2 (9.81e-03x signal)
+    1 nrad synchronous table tilt           = 9.81e-09 m/s^2 (1.01e+01x signal!)
+    Earth vert gradient x 1 mm offset       = 3.09e-09 m/s^2 (3.17e+00x signal)
+    Unshielded 10 pC in 10 mV/10cm patch    = 1.00e-09 m/s^2 (1.03e+00x signal!)
+    10 nT rotating magnetic gradient (Au)   = 5.97e-15 m/s^2 (6.13e-06x signal)
+
+  Band: 2.0 Hz (T=0.5s, above passive iso)
+    Signal g_base (1.5 kg)                  = 9.73e-10 m/s^2
+    Bearing shake (10 um CM, shared bench)  = 3.13e-05 m/s^2 (3.22e+04x signal)
+    Bearing shake (10 um CM, 10t floor)     = 2.37e-07 m/s^2 (2.43e+02x signal)
+    1 nrad synchronous table tilt           = 9.81e-09 m/s^2 (1.01e+01x signal!)
+    Earth vert gradient x 1 mm offset       = 3.09e-09 m/s^2 (3.17e+00x signal)
+    Unshielded 10 pC in 10 mV/10cm patch    = 1.00e-09 m/s^2 (1.03e+00x signal!)
+    10 nT rotating magnetic gradient (Au)   = 5.97e-15 m/s^2 (6.13e-06x signal)
+
+  CRITICAL BAND FINDING:
+    At f = 0.10 Hz (T = 10 s), the drive sits directly on Earth's secondary oceanic microseism peak
+    (NLNM ~ 1e-7 m/s^2/rtHz, typical lab ~ 1e-5 m/s^2/rtHz -> 100x to 10,000x above signal!).
+    And a 1 nrad synchronous floor tilt produces 9.81e-9 m/s^2 (10x the signal).
+    Therefore, ANY credible benchtop measurement requires:
+      (1) Shifting f_drive off the microseism peak (e.g. 10-20 mHz or 2-5 Hz),
+      (2) Differential inside-vs-outside sensing (exploiting zero exterior AC gravity for CMRR >= 10^4),
+      (3) Separate mechanical support for rotor vs sensors, grounded Faraday shield & high vacuum.

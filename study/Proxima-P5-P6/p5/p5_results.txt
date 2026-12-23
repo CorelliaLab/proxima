@@ -1,0 +1,87 @@
+==============================================================================
+P5.1: REPRODUCING RÄTZEL-WILKENS-MENZEL (2016/2017) & LORENZ GAUGE CHECK
+==============================================================================
+  Region III (s=70.0, z=50.0, rho=5.0): h_num=2.772588722240e-07, Rätzel=2.772588722240e-07, rel_err=0.00e+00
+  Region III (s=80.0, z=40.0, rho=2.0): h_num=1.150728289807e-07, Rätzel=1.150728289807e-07, rel_err=0.00e+00
+  Region III (s=95.0, z=60.0, rho=8.0): h_num=1.345888946485e-07, Rätzel=1.345888946485e-07, rel_err=0.00e+00
+  Curvature R_0r0r in Region II (emission shell)              : -3.051648e-08 m^-2
+  Curvature R_0r0r in Region III (between shells, pure gauge) : -0.000000e+00 m^-2
+  Curvature R_0r0r in Region IV (absorption shell)            : -7.149730e-11 m^-2
+
+  Lorenz gauge / stress-energy conservation check (d_mu bar{h}^{mu nu} = 0) across all regions:
+    Pre-emission (static)                   : |div0|/scale = 0.00e+00, |divz|/scale = 0.00e+00
+    Inside emission shell (near emitter)    : |div0|/scale = 3.42e-10, |divz|/scale = 2.22e-10
+    Inside Region III (mid-flight)          : |div0|/scale = 9.62e-11, |divz|/scale = 0.00e+00
+    Inside absorption shell (near absorber) : |div0|/scale = 4.73e-11, |divz|/scale = 8.35e-11
+    Post-absorption (final static)          : |div0|/scale = 1.85e-10, |divz|/scale = 0.00e+00
+
+==============================================================================
+P5.2: CONSERVED FINITE-SOURCE TWO-RING ARRAY — ACTIVE vs IDLE vs VACUUM
+  Pair-C-ratio two rings (E_R/E_C = 318.29/256.56 = 1.2406), Z_e = Z_a = 200 m, L_p = 80 m
+==============================================================================
+
+  Scale epsilon = 1e-12  (M_pulse=3.23e+16 kg, M_init_emit=6.46e+16 kg, |h|_max=3.60e-12):
+    VACUUM -> IDLE   : shapiro_out=+1.6580e-10 m, redshift_R=-8.1805e-11 m, dx_R=-5.3879e-12 m
+                       dt_coord_out=+1.6041e-10 m | dtau_R=+7.8607e-11 m | dtau_RT(free)=+1.3416e-10 m | dtau_RT(pin)=+1.7167e-10 m
+    VACUUM -> ACTIVE : shapiro_out=+2.0595e-10 m, redshift_R=-1.6123e-10 m, dx_R=-1.2072e-11 m
+                       dt_coord_out=+1.9388e-10 m | dtau_R=+3.2651e-11 m | dtau_RT(free)=+4.8903e-11 m | dtau_RT(pin)=+1.2658e-10 m
+    ACTIVE - IDLE    : d(t_coord_out)=+3.3465e-11 m | d(tau_R)=-4.5956e-11 m | d(tau_RT free)=-8.5256e-11 m | d(tau_RT pin)=-4.5092e-11 m
+    Dynamic capsule drift dx_S(80m)=+1.8478e-12 m, dx_S(160m)=+1.4976e-11 m  (NOT 120 m!)
+
+  Scale epsilon = 1e-09  (M_pulse=3.23e+19 kg, M_init_emit=6.46e+19 kg, |h|_max=3.60e-09):
+    VACUUM -> IDLE   : shapiro_out=+1.6580e-07 m, redshift_R=-8.1805e-08 m, dx_R=-5.3879e-09 m
+                       dt_coord_out=+1.6041e-07 m | dtau_R=+7.8607e-08 m | dtau_RT(free)=+1.3416e-07 m | dtau_RT(pin)=+1.7167e-07 m
+    VACUUM -> ACTIVE : shapiro_out=+2.0595e-07 m, redshift_R=-1.6123e-07 m, dx_R=-1.2072e-08 m
+                       dt_coord_out=+1.9388e-07 m | dtau_R=+3.2651e-08 m | dtau_RT(free)=+4.8903e-08 m | dtau_RT(pin)=+1.2658e-07 m
+    ACTIVE - IDLE    : d(t_coord_out)=+3.3465e-08 m | d(tau_R)=-4.5956e-08 m | d(tau_RT free)=-8.5256e-08 m | d(tau_RT pin)=-4.5092e-08 m
+    Dynamic capsule drift dx_S(80m)=+1.8478e-09 m, dx_S(160m)=+1.4976e-08 m  (NOT 120 m!)
+
+  Scale epsilon = 1e-06  (M_pulse=3.23e+22 kg, M_init_emit=6.46e+22 kg, |h|_max=3.60e-06):
+    VACUUM -> IDLE   : shapiro_out=+1.6580e-04 m, redshift_R=-8.1805e-05 m, dx_R=-5.3879e-06 m
+                       dt_coord_out=+1.6041e-04 m | dtau_R=+7.8607e-05 m | dtau_RT(free)=+1.3416e-04 m | dtau_RT(pin)=+1.7167e-04 m
+    VACUUM -> ACTIVE : shapiro_out=+2.0595e-04 m, redshift_R=-1.6123e-04 m, dx_R=-1.2072e-05 m
+                       dt_coord_out=+1.9388e-04 m | dtau_R=+3.2651e-05 m | dtau_RT(free)=+4.8903e-05 m | dtau_RT(pin)=+1.2658e-04 m
+    ACTIVE - IDLE    : d(t_coord_out)=+3.3465e-05 m | d(tau_R)=-4.5956e-05 m | d(tau_RT free)=-8.5256e-05 m | d(tau_RT pin)=-4.5092e-05 m
+    Dynamic capsule drift dx_S(80m)=+1.8478e-06 m, dx_S(160m)=+1.4976e-05 m  (NOT 120 m!)
+
+  Scale epsilon = 1e-04  (M_pulse=3.23e+24 kg, M_init_emit=6.46e+24 kg, |h|_max=3.60e-04):
+    VACUUM -> IDLE   : shapiro_out=+1.6580e-02 m, redshift_R=-8.1805e-03 m, dx_R=-5.3879e-04 m
+                       dt_coord_out=+1.6041e-02 m | dtau_R=+7.8607e-03 m | dtau_RT(free)=+1.3416e-02 m | dtau_RT(pin)=+1.7167e-02 m
+    VACUUM -> ACTIVE : shapiro_out=+2.0595e-02 m, redshift_R=-1.6123e-02 m, dx_R=-1.2072e-03 m
+                       dt_coord_out=+1.9388e-02 m | dtau_R=+3.2651e-03 m | dtau_RT(free)=+4.8903e-03 m | dtau_RT(pin)=+1.2658e-02 m
+    ACTIVE - IDLE    : d(t_coord_out)=+3.3465e-03 m | d(tau_R)=-4.5956e-03 m | d(tau_RT free)=-8.5256e-03 m | d(tau_RT pin)=-4.5092e-03 m
+    Dynamic capsule drift dx_S(80m)=+1.8478e-04 m, dx_S(160m)=+1.4976e-03 m  (NOT 120 m!)
+
+==============================================================================
+P5.3: GEOMETRY & STAND-OFF SWEEP (Z_e = 50, 200, 1000 m; TWO-RING vs RECEIVER-ONLY)
+  Testing Visser-Bassett-Liberati (ACTIVE vs VACUUM) & Clock-Redshift Sign (ACTIVE vs IDLE)
+==============================================================================
+  Two-ring (Pair C ratio), Z_e=50 m               :
+    ACTIVE vs VACUUM : Shapiro_out=+36.346k | Shapiro_RT=+65.317k | Redshift_R=-23.866k | Redshift_S=-35.323k
+                       d(tau_R)=+10.531k | d(tau_RT free)=+16.129k | d(tau_RT pin)=+29.994k | dx_S(320)= +9.966k
+    ACTIVE vs IDLE   : dShapiro_out=-0.906k | dRedshift_R=-3.014k | d(tau_R)=-3.968k | d(tau_RT pin)=-6.799k
+  Two-ring (Pair C ratio), Z_e=200 m              :
+    ACTIVE vs VACUUM : Shapiro_out=+17.162k | Shapiro_RT=+30.297k | Redshift_R=-13.436k | Redshift_S=-19.748k
+                       d(tau_R)= +2.721k | d(tau_RT free)= +4.075k | d(tau_RT pin)=+10.548k | dx_S(320)= +4.461k
+    ACTIVE vs IDLE   : dShapiro_out=+3.346k | dRedshift_R=-6.618k | d(tau_R)=-3.830k | d(tau_RT pin)=-3.758k
+  Two-ring (Pair C ratio), Z_e=1000 m             :
+    ACTIVE vs VACUUM : Shapiro_out=+10.449k | Shapiro_RT=+14.640k | Redshift_R=-11.572k | Redshift_S=-13.480k
+                       d(tau_R)= -2.312k | d(tau_RT free)= -4.900k | d(tau_RT pin)= +1.160k | dx_S(320)= +3.683k
+    ACTIVE vs IDLE   : dShapiro_out=+7.473k | dRedshift_R=-10.086k | d(tau_R)=-3.794k | d(tau_RT pin)=-1.823k
+  Receiver-ring ONLY (clock-freezer), Z_e=50 m    :
+    ACTIVE vs VACUUM : Shapiro_out=+34.971k | Shapiro_RT=+65.472k | Redshift_R=-34.506k | Redshift_S=-21.709k
+                       d(tau_R)= +0.465k | d(tau_RT free)=+25.763k | d(tau_RT pin)=+43.763k | dx_S(320)=+18.000k
+    ACTIVE vs IDLE   : dShapiro_out=-2.280k | dRedshift_R=-5.360k | d(tau_R)=-7.640k | d(tau_RT pin)=-9.619k
+  Receiver-ring ONLY (clock-freezer), Z_e=200 m   :
+    ACTIVE vs VACUUM : Shapiro_out=+15.720k | Shapiro_RT=+28.855k | Redshift_R=-18.387k | Redshift_S=-14.315k
+                       d(tau_R)= -2.666k | d(tau_RT free)= +6.483k | d(tau_RT pin)=+14.540k | dx_S(320)= +8.057k
+    ACTIVE vs IDLE   : dShapiro_out=+1.904k | dRedshift_R=-10.932k | d(tau_R)=-9.028k | d(tau_RT pin)=-1.042k
+  Receiver-ring ONLY (clock-freezer), Z_e=1000 m  :
+    ACTIVE vs VACUUM : Shapiro_out= +8.502k | Shapiro_RT=+12.694k | Redshift_R=-16.191k | Redshift_S= -8.856k
+                       d(tau_R)= -7.689k | d(tau_RT free)= -2.814k | d(tau_RT pin)= +3.838k | dx_S(320)= +6.652k
+    ACTIVE vs IDLE   : dShapiro_out=+5.527k | dRedshift_R=-14.698k | d(tau_R)=-9.171k | d(tau_RT pin)=+0.841k
+
+  CONVERGENCE CHECK (n_steps = 200 vs 400 vs 800 on Two-ring Z_e=200 m, eps=1e-6):
+    n_steps=200: shapiro_out=2.0594864404e-04, dtau_R=3.2651029197e-05, dtau_RT_pin=1.2658135432e-04
+    n_steps=400: shapiro_out=2.0594864404e-04, dtau_R=3.2650700747e-05, dtau_RT_pin=1.2658129732e-04
+    n_steps=800: shapiro_out=2.0594864404e-04, dtau_R=3.2650617952e-05, dtau_RT_pin=1.2658128291e-04

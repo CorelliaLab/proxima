@@ -1,0 +1,27 @@
+==============================================================================================
+P8C — CAN QUIETNESS COEXIST WITH CAPTURE? (TIDAL EXPOSURE vs CONTAINMENT & DELIVERY)
+==============================================================================================
+  Pulsed Quiet-Coast (duty=0.50): T_period=2.73 hr, analytic T_rms=145.1 E, T_peak=347.9 E
+  Pulsed Quiet-Coast (duty=0.25): T_period=6.89 hr, analytic T_rms=102.6 E, T_peak=347.9 E
+  Spatial l=4 Gerlich Box (50 kg): mA=18.39 kg (Helmholtz cone), mB=27.61 kg (+-22cm), mC=4.0 kg (Rc in [12.0,28.3]cm)
+    Drive period = 4.75 hr, exact T(0,t)=0, f4_amp = 9.702e-05 s^-2/m^2
+
+======================================================================================================================
+  Architecture (M=50 kg, 60 cm / 60 h)     |     Status | MaxOff |  End_r |   End_v |  PeakT |  RMS_T |  BallT | Quiet% |  2P_dSep
+                                           |            |   (mm) |   (mm) |  (um/s) |    (E) |    (E) |    (E) |  (<1E) |     (um)
+----------------------------------------------------------------------------------------------------------------------
+  1. Source-OFF control                    |     SP 14h |  50.00 |  50.00 |  0.0000 |    0.0 |    0.0 |    0.0 | 100.0% |      0.0
+  2. Open-Loop 4-Ring Maxwell (50 kg)      |     SP 13h |  50.00 |  50.00 |  1.1257 |   31.4 |    6.9 |   42.0 |  71.4% |    974.4
+  3. Continuous 3-Ring Paul Trap (50 kg)   |    TRAPPED |   5.26 |   2.00 |  0.3530 |  348.0 |  155.9 |  349.1 |   0.4% |   1997.0
+  4. Pulsed Quiet-Coast (duty=50%)         |    TRAPPED |   5.49 |   0.66 |  0.3452 |  348.1 |  144.9 |  349.3 |  50.9% |   2741.6
+  4. Pulsed Quiet-Coast (duty=25%)         |     SP 13h |  50.00 |  50.00 |  4.6100 |  350.3 |  105.6 |  352.8 |  58.3% |  92206.6
+  5a. l=4 Gerlich Box (STATIONARY, 60 h)   |    TRAPPED |   2.83 |   2.83 |  0.0002 |    0.3 |    0.1 |    2.3 | 100.0% |      4.0
+  5b. l=4 Gerlich Box (60 cm / 60 h)       |     SP 13h |  50.00 |  50.00 |  2.1674 |   44.9 |   13.8 |   56.6 |  53.5% |    728.6
+  6a. Closed-Loop Cubic (1 um, 60 s lat)   | DEL 2.69mm |   2.83 |  0.000 |  0.0002 |   0.06 |   0.00 |   0.09 | 100.0% |   118.67
+  6b. Closed-Loop Cubic (10 um, 60 s lat)  | DEL 2.58mm |   2.83 |  0.003 |  0.0020 |   0.06 |   0.01 |   0.09 | 100.0% |   118.67
+  6c. Closed-Loop Cubic (1 um, 300 s lat)  | DEL 2.69mm |   2.83 |  0.000 |  0.0006 |   0.06 |   0.00 |   0.09 | 100.0% |   119.43
+
+  Closed-Loop 24 h Post-Withdrawal Delivery Details (Intact Cubic 3-Design withdrawal to -120 m at 0.50 m/s):
+    6a. Closed-Loop Cubic (1 um, 60 s lat)  : Handoff=(0.000 mm, 0.0002 um/s) | 24h Max=2.691 mm | ResPull=0.8564 mm
+    6b. Closed-Loop Cubic (10 um, 60 s lat) : Handoff=(0.003 mm, 0.0020 um/s) | 24h Max=2.583 mm | ResPull=0.8564 mm
+    6c. Closed-Loop Cubic (1 um, 300 s lat) : Handoff=(0.000 mm, 0.0006 um/s) | 24h Max=2.693 mm | ResPull=0.8564 mm

@@ -1,0 +1,75 @@
+======================================================================================
+P6D.1 — DIAGNOSIS OF ASTRA'S 289 nm REST-START DRIFT vs REALIZABLE SCHEDULES
+======================================================================================
+  Schedule                                     |    v0 | Excess(nm) | t_exit(s) | Mean|T|(E) | Peak|T|(E)
+  Vol VI LP (unconstrained, gx!=0)             |  0.00 |   +289.030 |    0.350s |      29.86 |      86.63
+  Vol VI LP (unconstrained, gx!=0)             |  0.06 |    +22.348 |   STAYED  |       1.43 |       3.31
+  P6C Smooth-LP (100E, dM<=4kg, gx=0)          |  0.00 |   +306.332 |    0.350s |      36.62 |     140.69
+  P6C Smooth-LP (100E, dM<=4kg, gx=0)          |  0.06 |     +0.003 |   STAYED  |       1.42 |       4.32
+  P6C Smooth-LP (30E, dM<=1kg, gx=0)           |  0.00 |   +220.608 |    0.350s |      19.82 |      74.62
+  P6C Smooth-LP (30E, dM<=1kg, gx=0)           |  0.06 |     -0.007 |   STAYED  |       0.38 |       0.91
+  P6C Radial-Iris (2kg/st, Rmax=0.50m, gx=0)   |  0.00 |   +348.524 |    0.350s |      33.57 |     117.54
+  P6C Radial-Iris (2kg/st, Rmax=0.50m, gx=0)   |  0.06 |     -1.754 |   STAYED  |       1.91 |       4.24
+  P6C Radial-Iris (1kg/st, Rmax=0.35m, gx=0)   |  0.00 |   +142.130 |    0.350s |      13.32 |      55.23
+  P6C Radial-Iris (1kg/st, Rmax=0.35m, gx=0)   |  0.06 |     -1.997 |   STAYED  |       1.57 |       7.25
+
+======================================================================================
+P6D.2 — 3D GRAVITATIONAL PAUL TRAP (COAXIAL RADIAL-IRIS ALTERNATING-GRADIENT)
+======================================================================================
+  3-Station Bore-Clearing Radial-Iris Paul Trap (M_tot = 10.0 kg, R_min=0.12m, R_max=0.45m):
+    Balanced masses for EXACT zero DC tide: center m_c = 1.005 kg, flanks 2 x 4.498 kg at x = +-14.70 cm
+    DC average <T_xx>   = -2.585e-16 E (exact 0 -> Earnshaw DC defocusing canceled!)
+    Fundamental T_1     = 39.97 E | 2nd harmonic T_2 = 11.64 E | Peak |T_xx| = 69.58 E
+
+  --- Nonlinear 3D Integration (M_trap = 10 kg, T_1 = 40.0 E, 24 hr microgravity) ---
+    q_x | T_drv(hr) | T_sec_x(hr) | T_sec_r(hr) | Max|r|(mm) | v_esc(um/s) | a_drag(m/s2) |   Status
+   0.30 |      3.38 |       31.88 |       63.75 |      7.681 |       0.548 |     1.50e-11 |  TRAPPED
+   0.50 |      4.36 |       24.69 |       49.38 |      8.144 |       0.707 |     2.50e-11 |  TRAPPED
+   0.70 |      5.16 |       20.87 |       41.74 |      8.699 |       0.836 |     3.50e-11 |  TRAPPED
+   0.85 |      5.69 |       18.94 |       37.88 |      8.548 |       0.922 |     4.25e-11 |  TRAPPED
+   1.05 |      6.33 |       17.04 |       34.08 |     48.584 |       1.024 |     5.25e-11 |  TRAPPED
+
+  --- Nonlinear 3D Integration (M_trap = 50 kg, T_1 = 199.8 E, 24 hr microgravity) ---
+    q_x | T_drv(hr) | T_sec_x(hr) | T_sec_r(hr) | Max|r|(mm) | v_esc(um/s) | a_drag(m/s2) |   Status
+   0.30 |      1.51 |       14.26 |       28.51 |      7.681 |       1.224 |     7.49e-11 |  TRAPPED
+   0.50 |      1.95 |       11.04 |       22.09 |      8.145 |       1.581 |     1.25e-10 |  TRAPPED
+   0.70 |      2.31 |        9.33 |       18.67 |      8.886 |       1.870 |     1.75e-10 |  TRAPPED
+   0.85 |      2.55 |        8.47 |       16.94 |      8.729 |       2.061 |     2.12e-10 |  TRAPPED
+   1.05 |      2.83 |        7.62 |       15.24 |     65.029 |       2.290 |     2.62e-10 |  TRAPPED
+
+  --- Adiabatic Dragging Test of 50 kg Paul Trap (q_x=0.50, 24 hr microgravity) ---
+    Predicted critical axial drag acceleration (2 cm offset): a_crit = 5.00e-10 m/s^2
+    a_drag =  1.0e-10 m/s^2 (t_60cm= 30.4 hr): lag =  +3.42 mm -> CARRIED (37.0 cm in 24h)
+    a_drag =  5.0e-10 m/s^2 (t_60cm= 13.6 hr): lag = +50.00 mm -> SPILLED at t=5.4h
+    a_drag =  1.5e-09 m/s^2 (t_60cm=  7.9 hr): lag = +49.95 mm -> SPILLED at t=2.2h
+    a_drag =  5.0e-09 m/s^2 (t_60cm=  4.3 hr): lag = +49.88 mm -> SPILLED at t=1.2h
+
+======================================================================================
+P6D.3 — ROTATING GRAVITATIONAL DUMBBELL (BROUWER / TROJAN CORIOLIS 3D TRAP)
+======================================================================================
+  Two 5 kg spheres at R = 0.12 m: omega_0 = 6.2149e-04 rad/s (period 2pi/omega_0 = 2.81 hr)
+  Analytic 3D stability window: 1.0000 < Omega/omega_0 < sqrt(9/8) = 1.06066
+    Omega/w0=0.95 (maxRe=+3.2e-04): 0.2mm corot -> ESCAPED (5.3h)           | 5mm rest -> ESCAPED (1.6h)
+    Omega/w0=1.02 (maxRe=-5.9e-21): 0.2mm corot -> TRAPPED (max r=5.74 mm)  | 5mm rest -> ESCAPED (2.6h)
+    Omega/w0=1.04 (maxRe=+6.8e-20): 0.2mm corot -> TRAPPED (max r=6.49 mm)  | 5mm rest -> ESCAPED (2.5h)
+    Omega/w0=1.08 (maxRe=+1.1e-04): 0.2mm corot -> ESCAPED (7.7h)           | 5mm rest -> ESCAPED (2.4h)
+
+======================================================================================
+P6D.4 — QUIETNESS vs CONFINEMENT TRADE-OFF & CLOSED-LOOP FEEDBACK
+======================================================================================
+  Closed-Loop Active Gravitational Feedback (10 kg ring steered to d = R/sqrt(2) = +8.49 cm):
+    Peak axial acceleration g_max   = 1.784e-08 m/s^2  (analytic 1.784e-08 m/s^2)
+    Simultaneous center tide T_xx   = -3.377e-14 E  (EXACT ZERO at the Helmholtz point!)
+    10 s displacement from rest     = 892.0 nm (still < 1 um in 10 s!)
+    Time to drag 0.60 m from rest   = 8202 s (2.28 hr) in zero-g microgravity
+    Ratio to Earth's gravity        = 1.82e-09 (1.8 billionths of 1 g!)
+
+  Quietness vs Confinement Trade-Off Summary:
+    - Static 3D low-tide pocket (Maxwell / Radial-Iris): T_pocket ~ 0.4-5.6 E, ZERO 3D confinement (Earnshaw).
+    - Open-loop 3D Paul trap (10-50 kg): CONFIRMED 3D stable in zero-g (carries 37 cm in 24h at 1e-10 m/s^2),
+      BUT requires 70-348 E peak oscillating tides (destroys quietness!) and holds only v_esc ~ 0.7-2.1 um/s.
+    - Closed-loop active feedback (10 kg): ~36x stronger acceleration (1.78e-8 m/s^2 vs 5e-10) while keeping
+      center tide identically zero (Helmholtz point), but requires active optical sensing + 3D actuators
+      and STILL requires microgravity (or mechanical Earth-gravity support) for macroscopic travel.
+
+Saved trajectory traces to p6d_trajectories.npz and CSV tables.

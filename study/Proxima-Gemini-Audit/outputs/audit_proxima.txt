@@ -1,0 +1,78 @@
+==============================================================================
+TEST 1: INDEPENDENT RE-DERIVATION CHECK ON PAIR C (EXACT ALL-REGION KERNEL)
+==============================================================================
+  u=70 capsule centre              : H_exact=  -48.814703, H_quad=  -48.814743, diff=3.98e-05
+  u=70 receiver centre             : H_exact=  -47.814703, H_quad=  -47.814745, diff=4.21e-05
+  u=70 INSIDE receiver wall r=12   : H_exact=  -48.454649, H_quad=  -48.453023, diff=1.63e-03
+  u=70 mid-gap vacuum              : H_exact=  -54.695189, H_quad=  -54.695187, diff=2.01e-06
+  Capsule exit:  x=119.999932, px=-4.17e-06, z_rx_gauge=-1.372198e-04
+  Receiver exit: x=160.000054, px=3.64e-06, z_rx_gauge=9.536347e-11
+
+==============================================================================
+TEST 2: DIRECT, UNRELAYED LIGHT RAYS IN EXACT PAIR C (NO RELAY NEEDED!)
+==============================================================================
+  Sample planar (y=0) direct null rays from (u=0, x=0, z=0) to x=160:
+    p0=  0.5: u_hit= 69.873 m (233.07 ns), z_hit=   +67.807 m, walls=(True,True)
+    p0=  1.0: u_hit=121.148 m (404.11 ns), z_hit=   -27.642 m, walls=(True,False)
+    p0=  1.5: u_hit= 77.571 m (258.75 ns), z_hit=   +83.753 m, walls=(True,True)
+    p0=  2.0: u_hit= 85.792 m (286.17 ns), z_hit=  -213.115 m, walls=(True,False)
+    p0=  2.5: u_hit= 83.719 m (279.26 ns), z_hit=  -150.877 m, walls=(True,False)
+    p0=  3.0: u_hit= 83.633 m (278.97 ns), z_hit=   +25.465 m, walls=(True,True)
+    p0=  3.5: u_hit= 67.662 m (225.70 ns), z_hit=   +51.675 m, walls=(True,True)
+    p0=  4.0: u_hit= 51.463 m (171.66 ns), z_hit=  +145.146 m, walls=(True,True)
+    p0=  5.0: u_hit= 36.264 m (120.96 ns), z_hit=  +272.851 m, walls=(True,True)
+    p0=  6.0: u_hit= 28.547 m ( 95.22 ns), z_hit=  +378.042 m, walls=(True,True)
+    p0=  8.0: u_hit= 20.420 m ( 68.11 ns), z_hit=  +567.693 m, walls=(True,True)
+    p0= 10.0: u_hit= 16.085 m ( 53.65 ns), z_hit=  +748.561 m, walls=(True,True)
+    p0= 15.0: u_hit= 10.661 m ( 35.56 ns), z_hit= +1175.934 m, walls=(True,True)
+  Scanning fine planar p0 in [0.5, 16.0] for exact z_hit=0 hits on receiver worldline:
+  [PLANAR DIRECT HIT] p0=1.114280 (launch elev +6.19 deg from +x): u_arr = 97.9723 m (326.80 ns!), z_err=1.33e-04, in_C_wall=True, in_R_wall=False
+  [PLANAR DIRECT HIT] p0=1.668578 (launch elev +28.13 deg from +x): u_arr = 79.7550 m (266.03 ns!), z_err=-1.12e-03, in_C_wall=True, in_R_wall=True
+  [PLANAR DIRECT HIT] p0=2.635104 (launch elev +48.44 deg from +x): u_arr = 79.6755 m (265.77 ns!), z_err=3.78e-03, in_C_wall=True, in_R_wall=True
+  [PLANAR DIRECT HIT] p0=3.060943 (launch elev +53.82 deg from +x): u_arr = 90.8856 m (303.16 ns!), z_err=-1.84e-04, in_C_wall=True, in_R_wall=False
+  [PLANAR DIRECT HIT] p0=3.375930 (launch elev +57.00 deg from +x): u_arr = 75.3931 m (251.48 ns!), z_err=-4.07e-05, in_C_wall=True, in_R_wall=True
+
+==============================================================================
+TEST 3: STATIC RECEIVER-RING CONTROL ('GRAVITATIONAL CLOCK FREEZER')
+  ZERO moving ring, ZERO capsule, ZERO harmonics, ZERO interior tides!
+==============================================================================
+  K_R=1.00, u_pulse=80.0m (E*= 0.14x PairC): post-pulse radio=123.78m (412.87ns) | direct light= 75.77m (252.74ns, p0=1.714) | sender_exit=(x=20.4, z=-200.6)
+  K_R=2.00, u_pulse=80.0m (E*= 0.28x PairC): post-pulse radio= 97.69m (325.86ns) | direct light= 56.77m (189.36ns, p0=2.229) | sender_exit=(x=41.9, z=-385.3)
+  K_R=4.00, u_pulse=80.0m (E*= 0.56x PairC): post-pulse radio= 83.63m (278.96ns) | direct light= 41.43m (138.19ns, p0=3.006) | sender_exit=(x=89.1, z=-691.3)
+  K_R=4.00, u_pulse=40.0m (E*= 0.28x PairC): post-pulse radio= 63.58m (212.09ns) | direct light= 41.43m (138.19ns, p0=3.006) | sender_exit=(x=20.4, z=-401.1)
+  K_R=8.00, u_pulse=20.0m (E*= 0.28x PairC): post-pulse radio= 46.64m (155.58ns) | direct light= 34.02m (113.50ns, p0=3.756) | sender_exit=(x=10.1, z=-408.3)
+  K_R=3.98, u_pulse=80.0m (E*= 0.55x PairC): post-pulse radio= 83.69m (279.17ns) | direct light= 41.52m (138.51ns, p0=3.000) | sender_exit=(x=88.6, z=-688.8)
+
+==============================================================================
+TEST 4: DISTANT REFEREE, LAUNCHPAD CLOCK & ROUND-TRIP CHECK IN PAIR C
+==============================================================================
+  Capsule (x=0, y=0)          : x=  120.00, px=-0.0000, y=   -0.00, py=-0.0000, z_rel_rx=    -0.00 m, ct_out_rel_rx=   +80.00 m
+  Receiver (x=160, y=0)       : x=  160.00, px=+0.0000, y=    0.00, py=+0.0000, z_rel_rx=    +0.00 m, ct_out_rel_rx=   +80.00 m
+  Near-Launchpad (x=-15, y=0) : x=  130.66, px=+0.4087, y=    0.00, py=+0.0000, z_rel_rx=    +3.95 m, ct_out_rel_rx=   +83.95 m
+  Referee (x=80, y=1000)      : x=   80.46, px=+0.0286, y=  986.33, py=-0.5761, z_rel_rx= -2112.34 m, ct_out_rel_rx= -2032.34 m
+  Referee (x=80, y=10000)     : x=   80.00, px=+0.0003, y= 9998.63, py=-0.0575, z_rel_rx= -3440.50 m, ct_out_rel_rx= -3360.50 m
+  => Receiver clock DELAY relative to y=1 km referee:  2112.34 m (7046.0 ns)
+  => Receiver clock DELAY relative to y=10 km referee: 3440.50 m (11476.3 ns)
+
+==============================================================================
+TEST 5: TRUE P3-VS-P4 TIDAL COMPARATOR & 0.1% GAIN / TIMING-JITTER COLLAPSE
+==============================================================================
+  At r=5m around receiver:
+    Original P3 single-ring peak tide:      2.209445e-03 m^-2
+    Pair C moving-ring-alone peak tide:     9.193301e-03 m^-2  (4.16x LARGER than P3!)
+    Pair C compensated nominal peak tide:   1.658951e-08 m^-2  (ratio vs PairC_mov=554,164x, vs P3=133,183x)
+    Pair C with 0.1% rx gain error:         9.180062e-06 m^-2  (rate=8.25e+11 s^-2, ratio collapses to 1001.4x!)
+    Pair C with 0.1 ns (3cm) rx jitter:     5.095741e-05 m^-2  (rate=4.58e+12 s^-2, ratio collapses to 180.4x!)
+    Under 0.1% rx gain error across 10m diameter (x=155..165):
+      Final diameter change: 0.929 cm, relative shear velocity: 241,859.4 m/s (241.86 km/s)!
+
+==============================================================================
+TEST 6: COMPACTNESS (HOOP CONJECTURE), DYSON LUMINOSITY & g_zz < 0 AUDIT
+==============================================================================
+  Integrated total weight int(K_C+K_R)du = 574.8454 m
+  Source normalization E*                = 1.7393e+46 J  (M* = 1.9352e+29 kg = 0.0973 M_sun)
+  Schwarzschild radius of M*: r_s        = 287.42 m  (vs 160 m course, 12 m ring radius!)
+  Peak luminosity P_peak / (c^5/G)       = 9.00 x Dyson/Planck luminosity (3.265e+53 W)
+  At u=70 in receiver gauge: min H       = -133.94 at x=-20m (g_zz = 1+H = -132.94 < 0!)
+                             max H       = 2.55 at x=106m
+  Near-endpoint jump: u=0.05: C0=0.000411, R0=0.000404 | u=79.95: C0=0.002002, R0=0.002069

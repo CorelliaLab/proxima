@@ -1,0 +1,94 @@
+====================================================================================
+P5 CLOSURE REVISION — INDEPENDENT VERIFICATION OF ASTRA'S LARGE-Z_e FINDING
+====================================================================================
+
+[1] Direct Verification of Astra's Proxima-Crosscheck.py (Two-ring, unrotated N=16):
+   Z_e (m) | n_pan |  GL |       path/k |      clock/k |        sum/k | RegIII sum/k
+      1000 |   400 |  24 |   +14.641915 |   -13.480304 |    +1.161611 |    +1.770334
+      1000 |  1600 |  48 |   +14.642057 |   -13.480304 |    +1.161753 |    +1.770338
+      1000 |  3200 |  64 |   +14.642080 |   -13.480304 |    +1.161776 |    +1.770338
+      2000 |   400 |  24 |   +13.439004 |   -13.528635 |    -0.089631 |    +0.881490
+      2000 |  1600 |  48 |   +13.439146 |   -13.528635 |    -0.089489 |    +0.881493
+      2000 |  3200 |  64 |   +13.439169 |   -13.528635 |    -0.089465 |    +0.881493
+      5000 |   400 |  24 |   +13.707577 |   -14.551856 |    -0.844279 |    +0.352102
+      5000 |  1600 |  48 |   +13.707718 |   -14.551856 |    -0.844138 |    +0.352103
+      5000 |  3200 |  64 |   +13.707742 |   -14.551856 |    -0.844114 |    +0.352103
+
+[2] Exact Z_e -> infinity Asymptotes (Jensen Formula) & Discrete-Beam-Graze Check:
+  Two-ring (Pair C ratio: x=0, 160 m):
+    Continuous ring (exact Jensen):  lim(sum/k) =  -1.350146 | C_path =  -5.759988 | RegIII path/k =  +4.069267
+    Discrete N=16 (phase=0, unrot):  lim(sum/k) =  -1.348447 | C_path =  -5.758289
+    Discrete N=16 (phase=0.5, rot):  lim(sum/k) =  -1.351011 | C_path =  -5.760852
+  Control B: Receiver-ring ONLY (x=160 m):
+    Continuous ring (exact Jensen):  lim(sum/k) =  +1.183083 | C_path =  -7.850959 | RegIII path/k =  +4.069267
+    Discrete N=16 (phase=0, unrot):  lim(sum/k) =  +1.183083 | C_path =  -7.850959
+    Discrete N=16 (phase=0.5, rot):  lim(sum/k) =  +1.183083 | C_path =  -7.850959
+  Control C: External-clock transit (x=60, 100 m):
+    Continuous ring (exact Jensen):  lim(sum/k) =  +3.127696 | C_path =  -3.114394 | RegIII path/k =  +4.069267
+    Discrete N=16 (phase=0, unrot):  lim(sum/k) =  +3.134468 | C_path =  -3.107622
+    Discrete N=16 (phase=0.5, rot):  lim(sum/k) =  +3.124294 | C_path =  -3.117796
+
+[3] Full Standoff Sweep (Z_e = 50 m to 200,000 m) — ACTIVE vs VACUUM and ACTIVE vs IDLE:
+
+  --- Two-ring (Pair C, N=16 unrot)  [exact Z_e->inf asymptote: sum/k -> -1.348447] ---
+   Z_e (m) |     path/k |   2ln2Ze+C |    clock/k |      sum/k |   sum-inf | (A-I)sum/k
+        50 |  +65.31856 |   +3.45205 |  -35.32343 |  +29.99513 | +31.34358 |   -6.79709
+       200 |  +30.29839 |   +6.22464 |  -19.74828 |  +10.55011 | +11.89856 |   -3.75597
+      1000 |  +14.64206 |   +9.44352 |  -13.48030 |   +1.16175 |  +2.51020 |   -1.82086
+      2000 |  +13.43915 |  +10.82981 |  -13.52863 |   -0.08949 |  +1.25896 |   -1.58232
+      5000 |  +13.70772 |  +12.66239 |  -14.55186 |   -0.84414 |  +0.50431 |   -1.44144
+     10000 |  +14.57153 |  +14.04869 |  -15.66773 |   -1.09620 |  +0.25224 |   -1.39487
+     50000 |  +17.37213 |  +17.26756 |  -18.67014 |   -1.29801 |  +0.05043 |   -1.35775
+    200000 |  +20.06626 |  +20.04015 |  -21.40213 |   -1.33587 |  +0.01258 |   -1.35080
+
+  --- Two-ring (Pair C, N=16 rot+0.5)  [exact Z_e->inf asymptote: sum/k -> -1.351011] ---
+   Z_e (m) |     path/k |   2ln2Ze+C |    clock/k |      sum/k |   sum-inf | (A-I)sum/k
+        50 |  +65.31603 |   +3.44949 |  -35.32343 |  +29.99261 | +31.34362 |   -6.79961
+       200 |  +30.29586 |   +6.22208 |  -19.74828 |  +10.54759 | +11.89860 |   -3.75849
+      1000 |  +14.63953 |   +9.44095 |  -13.48030 |   +1.15923 |  +2.51024 |   -1.82339
+      2000 |  +13.43662 |  +10.82725 |  -13.52863 |   -0.09201 |  +1.25900 |   -1.58485
+      5000 |  +13.70519 |  +12.65983 |  -14.55186 |   -0.84666 |  +0.50435 |   -1.44396
+     10000 |  +14.56901 |  +14.04612 |  -15.66773 |   -1.09873 |  +0.25228 |   -1.39739
+     50000 |  +17.36960 |  +17.26500 |  -18.67014 |   -1.30054 |  +0.05047 |   -1.36027
+    200000 |  +20.06374 |  +20.03759 |  -21.40213 |   -1.33839 |  +0.01262 |   -1.35332
+
+  --- Control B: Receiver-ring ONLY  [exact Z_e->inf asymptote: sum/k -> +1.183083] ---
+   Z_e (m) |     path/k |   2ln2Ze+C |    clock/k |      sum/k |   sum-inf | (A-I)sum/k
+        50 |  +65.47218 |   +1.35938 |  -21.70911 |  +43.76307 | +42.57999 |   -9.61913
+       200 |  +28.85483 |   +4.13197 |  -14.31471 |  +14.54012 | +13.35704 |   -1.04168
+      1000 |  +12.69374 |   +7.35085 |   -8.85583 |   +3.83791 |  +2.65482 |   +0.84067
+      2000 |  +11.41847 |   +8.73714 |   -8.90582 |   +2.51264 |  +1.32956 |   +1.01796
+      5000 |  +11.64375 |  +10.56972 |   -9.92802 |   +1.71574 |  +0.53265 |   +1.11831
+     10000 |  +12.49321 |  +11.95602 |  -11.04364 |   +1.44957 |  +0.26649 |   +1.15090
+     50000 |  +15.28235 |  +15.17489 |  -14.04595 |   +1.23641 |  +0.05333 |   +1.17668
+    200000 |  +17.97435 |  +17.94748 |  -16.77793 |   +1.19642 |  +0.01333 |   +1.18148
+
+  --- Control C: External clocks (60,100m)  [exact Z_e->inf asymptote: sum/k -> +3.124294] ---
+   Z_e (m) |     path/k |   2ln2Ze+C |    clock/k |      sum/k |   sum-inf | (A-I)sum/k
+        50 |  +79.96790 |   +6.09254 |  -33.62743 |  +46.34047 | +43.21617 |  -12.83932
+       200 |  +33.99333 |   +8.86513 |  -18.28658 |  +15.70675 | +12.58245 |   +0.54311
+      1000 |  +17.27927 |  +12.08401 |  -11.64822 |   +5.63105 |  +2.50675 |   +2.64189
+      2000 |  +16.07404 |  +13.47030 |  -11.69554 |   +4.37851 |  +1.25421 |   +2.88486
+      5000 |  +16.34565 |  +15.30288 |  -12.71938 |   +3.62626 |  +0.50197 |   +3.02891
+     10000 |  +17.21075 |  +16.68918 |  -13.83542 |   +3.37533 |  +0.25104 |   +3.07666
+     50000 |  +20.01240 |  +19.90805 |  -16.83789 |   +3.17451 |  +0.05022 |   +3.11478
+    200000 |  +22.70673 |  +22.68064 |  -19.56988 |   +3.13685 |  +0.01255 |   +3.12192
+
+[4] Control A — Static Spherical Lead Shell Around Alice (R = 12 m, L = 160 m, ZERO light pulses):
+  Shapiro round-trip delay (distant clock) :  +14.36107 GM/c^2  (STRICTLY POSITIVE)
+  Alice's static gravitational redshift    :  -26.66667 GM/c^2  (clock runs slow in lead shell)
+  Alice's pinned round-trip proper time    :  -12.30560 GM/c^2  (NEGATIVE — pure local redshift!)
+  -> Proves negative pinned round-trip proper time is a universal local-clock redshift
+     effect whenever the clock sits deeper in a gravity well than the ray's path average,
+     even for a completely static shell of ordinary lead.
+
+[5] Zero-Crossing Standoff Z_e* for Two-Ring Pinned Round-Trip Proper Time:
+  Two-ring (unrotated N=16) pinned_RT crosses zero at Z_e* = 1866.91 m.
+  For Z_e < 1867 m, static 1/Z_e emitter/absorber Shapiro delay outweighs local redshift;
+  for Z_e > 1867 m, local Capsule-ring redshift outweighs ray delay and sum/k -> -1.348447.
+  MEANWHILE, asymptotic propagation delay path/k > +13.44k for ALL Z_e, growing as +2 ln(2 Z_e).
+
+[6] Free-Falling vs Pinned Round-Trip Proper Time (Two-ring, rotated N=16, GL-48):
+  Z_e= 1000 m: shapiro_rt/k= +14.6395 | pinned_rt/k=  +1.1592 | free_rt/k=  -4.9009 | (2*dx_R-dx_S)/k=  -6.0601
+  Z_e= 2000 m: shapiro_rt/k= +13.4366 | pinned_rt/k=  -0.0920 | free_rt/k=  -6.3999 | (2*dx_R-dx_S)/k=  -6.3079
+  Z_e= 5000 m: shapiro_rt/k= +13.7052 | pinned_rt/k=  -0.8467 | free_rt/k=  -7.3049 | (2*dx_R-dx_S)/k=  -6.4582

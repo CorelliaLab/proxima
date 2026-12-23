@@ -1,0 +1,8 @@
+transducer,f_drive_Hz,f0_Hz,Q,x_base_m,x_15kgW_m
+"Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), drive f=0.10 Hz",0.1,0.4983,100.0,1.0346001353027543e-10,1.6553602164844068e-09
+"Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), drive f=0.0127 Hz",0.0127,0.4983,100.0,9.935808152532508e-11,1.5897293044052013e-09
+"Simple pendulum L=1.0 m (f0=0.498 Hz, Q=100), resonant f=0.498 Hz",0.4983,0.4983,100.0,9.929354476872445e-09,1.5886967162995912e-07
+"Soft torsion (Westphal-like f0=3.59 mHz, Q=4.9), drive f=12.7 mHz",0.0127,0.00359,4.9,1.6581024170569086e-07,2.652963867291054e-06
+"Soft torsion (Westphal-like f0=3.59 mHz, Q=4.9), drive f=0.10 Hz",0.1,0.00359,4.9,2.46860263270452e-09,3.949764212327232e-08
+"Cryo levitated resonator (Fuchs-like f0=4.8 Hz, Q=1e4), off-res 2 Hz",2.0,4.8,10000.0,1.2948988494264672e-12,2.0718381590823475e-11
+"Cryo levitated resonator (Fuchs-like f0=4.8 Hz, Q=1e4), detuned 10 mHz",4.79,4.8,10000.0,2.5701555135061744e-10,4.112248821609879e-09

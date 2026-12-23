@@ -1,0 +1,9 @@
+instrument,asd_m_s2_rthz,band,citation_note,T_snr5_base_s,T_snr5_opt_s,T_snr5_15kgW_s
+"MEMS gravimeter (Middlemiss et al., Nature 2016)",4e-07,0.01-1 Hz,40 uGal/rtHz (1 s),8444324.894657949,2111081.2236644872,32985.64411975761
+"Linear-spring MEMS gravimeter (modern, 2024)",1.2e-08,1 Hz,1.2 uGal/rtHz,7599.892405192153,1899.9731012980383,29.687079707781848
+Mobile cold-atom gravimeter (Freier 2016 / Birmingham),3.7e-07,0.5-1 Hz,37 ng/rtHz,7225175.487991708,1806293.871997927,28223.34174996761
+Lab cold-atom gravimeter (Hu 2013 / BEC ~42 nGal),4.2e-08,0.25-1 Hz,4.2 uGal/rtHz,93098.68196360387,23274.670490900968,363.6667264203276
+"Torsion pendulum (Westphal et al., Nature 2021, night)",4.2e-09,12.7 mHz - 0.1 Hz,<2e-11 m/s^2 in 12 h,930.9868196360392,232.7467049090098,3.636667264203278
+"Cryo levitated magnet (Fuchs et al., Sci. Adv. 2024)",1.16e-09,4.8-26 Hz,0.5 fN/rtHz / 0.43 mg,71.01677236407335,17.754193091018337,0.2774092670471615
+Superconducting gravimeter (GWR iGrav benchmark),3e-09,1 mHz - 0.1 Hz,0.3 uGal/rtHz,474.99327532450957,118.74831883112739,1.8554424817363655
+"Space drag-free (LISA Pathfinder, Armano PRL 2018)",1.74e-15,2-30 mHz,1.74 fm/s^2/rtHz,1.5978773781916506e-10,3.9946934454791264e-11,6.241708508561135e-13

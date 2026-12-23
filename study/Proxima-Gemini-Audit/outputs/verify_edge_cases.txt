@@ -1,0 +1,37 @@
+=== 1. HIGH-PRECISION CONVERGENCE OF DIRECT UNRELAYED NULL RAYS IN PAIR C ===
+  p0=1.114280: u_arr= 97.9724 m (326.80 ns) | du_conv=3.69e-05 m, z_fine=-5.89e-05 m, walls=(True,False)
+  p0=1.668576: u_arr= 79.7549 m (266.03 ns) | du_conv=1.89e-07 m, z_fine=-7.68e-06 m, walls=(True,True)
+  p0=2.635100: u_arr= 79.6756 m (265.77 ns) | du_conv=1.71e-05 m, z_fine=-6.77e-04 m, walls=(True,True)
+  p0=3.060943: u_arr= 90.8856 m (303.16 ns) | du_conv=1.34e-05 m, z_fine=-3.44e-05 m, walls=(True,False)
+  p0=3.375930: u_arr= 75.3930 m (251.48 ns) | du_conv=2.75e-05 m, z_fine=+1.75e-04 m, walls=(True,True)
+
+=== 2. IMPULSIVE / SHORT STATIC RECEIVER-RING CONTROL (SENDER BARELY MOVES) ===
+  K_R=16.00, u_pulse=10.0m (E*= 0.28x PairC): post-pulse radio= 38.19m (127.40ns) | direct light=31.65m (105.56ns) | sender dx=5.03m, z=-411.8m
+  K_R=32.00, u_pulse= 5.0m (E*= 0.28x PairC): post-pulse radio= 33.98m (113.33ns) | direct light=30.65m (102.24ns) | sender dx=2.51m, z=-413.5m
+  K_R= 1.15, u_pulse=80.0m (E*= 0.16x PairC): post-pulse radio=117.50m (391.93ns) | direct light=71.69m (239.12ns) | sender dx=23.59m, z=-229.4m
+
+=== 3. PAIR C vs FLAT SPACE: CHECKING WHAT HAPPENS TO A FIXED-x SENDER (STATIC CLOCK AT x=0) ===
+  Pinned sender (x=0 fixed!) K_R=2.0, u_pulse=80.0m: zs=-415.19m, post-pulse radio=109.76m (366.13ns)!
+  Pinned sender (x=0 fixed!) K_R=8.0, u_pulse=20.0m: zs=-415.19m, post-pulse radio=49.76m (165.99ns)!
+
+=== 4. CHECK OFF-AXIS (y != 0) GRAVITATIONALLY LENSED DIRECT RAYS IN PAIR C ===
+  Scanning 2D (p0, q0) for gravitationally lensed off-axis rays returning to y=0 at x=160:
+    p0=1.00, q0=2.310 -> u_hit= 93.897m (313.21ns), z_hit=  -4.115m, walls=(True,False)
+    p0=1.20, q0=2.310 -> u_hit= 95.547m (318.71ns), z_hit=  -7.124m, walls=(True,False)
+    p0=1.40, q0=2.296 -> u_hit= 98.337m (328.02ns), z_hit= -11.712m, walls=(True,False)
+    p0=1.40, q0=2.889 -> u_hit= 84.928m (283.29ns), z_hit=-267.896m, walls=(True,False)
+    p0=1.60, q0=2.268 -> u_hit=102.623m (342.32ns), z_hit= -17.856m, walls=(True,False)
+    p0=1.60, q0=2.851 -> u_hit= 84.116m (280.58ns), z_hit=-252.968m, walls=(True,False)
+    p0=1.80, q0=2.221 -> u_hit=109.222m (364.33ns), z_hit= -25.798m, walls=(True,False)
+    p0=1.80, q0=2.795 -> u_hit= 83.178m (277.45ns), z_hit=-235.263m, walls=(True,False)
+    p0=2.00, q0=1.988 -> u_hit=107.226m (357.67ns), z_hit= -19.389m, walls=(True,False)
+    p0=2.00, q0=2.048 -> u_hit=106.968m (356.81ns), z_hit= -19.580m, walls=(True,False)
+    p0=2.00, q0=2.151 -> u_hit=119.906m (399.96ns), z_hit= -36.292m, walls=(True,False)
+    p0=2.00, q0=2.719 -> u_hit= 82.077m (273.78ns), z_hit=-213.484m, walls=(True,True)
+    --> Sign change in z_hit between p0=2.20 (u=80.76m, z=-185.33) and p0=2.40 (u=80.64m, z=+45.60)!
+    --> Sign change in z_hit between p0=2.40 (u=80.64m, z=+45.60) and p0=2.40 (u=79.18m, z=-147.63)!
+    --> Sign change in z_hit between p0=2.40 (u=79.18m, z=-147.63) and p0=2.60 (u=78.56m, z=+66.23)!
+    --> Sign change in z_hit between p0=2.60 (u=78.56m, z=+66.23) and p0=2.60 (u=77.29m, z=-97.81)!
+    --> Sign change in z_hit between p0=2.60 (u=77.29m, z=-97.81) and p0=2.80 (u=77.93m, z=+74.99)!
+    --> Sign change in z_hit between p0=2.80 (u=77.93m, z=+74.99) and p0=2.80 (u=75.18m, z=-41.10)!
+    --> Sign change in z_hit between p0=2.80 (u=75.18m, z=-41.10) and p0=3.00 (u=73.27m, z=+1.99)!
