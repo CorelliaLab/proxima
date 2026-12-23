@@ -18,6 +18,14 @@ That moment is why this project is public. The question had gradually changed. W
 
 On a phone, use Index, Map and Inspector to switch panes. For offline use, download [the standalone HTML](docs/index.html) and open it in a browser.
 
+## Make a map like this
+
+[Follow one claim into Python](docs/PAPERS_TO_CODE.md) · [Browse all 53 paper-to-code links](docs/PAPER_CODE_INDEX.md) · [Build an X-Ray](docs/HOW_TO_BUILD_AN_XRAY.md)
+
+Start with Volume VIII §4.2. The paper says two designs faced the same random trials. The two Python calls show exactly which conditions they shared and which changed. That distinction matters when deciding what the comparison can tell us about feedback.
+
+For a new project, see the [agent instructions](AGENTS.md), [upstream overview](XRAY.md) and [local build steps](BUILD.md).
+
 ## The exploration
 
 | Volume | Question |
